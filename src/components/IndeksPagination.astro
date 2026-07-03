@@ -1,0 +1,148 @@
+---
+interface Props {
+  currentPage?: number
+  totalPages?: number
+}
+
+const { currentPage = 1, totalPages = 25 } = Astro.props
+
+const pages: (number | string)[] = [1, 2, 3, 4, "...", totalPages]
+---
+
+<div class="pagination">
+
+  <!-- Prev -->
+  <button type="button" aria-label="Halaman sebelumnya" class="pagination-nav">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/>
+    </svg>
+  </button>
+
+  <!-- Page numbers -->
+  {pages.map((page) => {
+    const isActive = page === currentPage
+    const isEllipsis = page === "..."
+    return (
+      <button
+        type="button"
+        aria-label={typeof page === "number" ? `Halaman ${page}` : undefined}
+        aria-current={isActive ? "page" : undefined}
+        class:list={[
+          "pagination-page",
+          { "is-active": isActive, "is-ellipsis": isEllipsis },
+        ]}
+        disabled={isActive || isEllipsis}
+      >
+        {page}
+      </button>
+    )
+  })}
+
+  <!-- Next -->
+  <button type="button" aria-label="Halaman berikutnya" class="pagination-nav">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+    </svg>
+  </button>
+
+</div>
+
+<style is:global>
+  .pagination {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Prev / Next arrows */
+  .pagination-nav {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: #333;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .pagination-nav svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+  .pagination-nav:hover {
+    color: #8d4be6;
+    background-color: rgba(141, 75, 230, 0.08);
+  }
+  .pagination-nav:active {
+    background-color: rgba(141, 75, 230, 0.16);
+  }
+  .pagination-nav:focus-visible {
+    outline: 2px solid #8d4be6;
+    outline-offset: 2px;
+  }
+
+  /* Page number buttons */
+  .pagination-page {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    padding: 0;
+    border-radius: 9999px;
+    cursor: pointer;
+    color: #333;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+  }
+
+  @media (min-width: 1024px) {
+    .pagination-page {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  /* Hover (only for non-active, non-ellipsis) */
+  .pagination-page:not(.is-active):not(.is-ellipsis):hover {
+    color: #fff;
+    background-image: linear-gradient(110deg, rgba(1, 205, 219, 0.85) 3.33%, rgba(141, 75, 230, 0.85) 108.79%);
+  }
+  .pagination-page:not(.is-active):not(.is-ellipsis):active {
+    transform: scale(0.96);
+  }
+  .pagination-page:focus-visible {
+    outline: 2px solid #8d4be6;
+    outline-offset: 2px;
+  }
+
+  /* Active page — gradient bg, white text, not clickable */
+  .pagination-page.is-active {
+    color: #fff;
+    background-image: linear-gradient(110deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);
+    cursor: default;
+    pointer-events: none;
+  }
+
+  /* Ellipsis "..." — not interactive */
+  .pagination-page.is-ellipsis {
+    cursor: default;
+    pointer-events: none;
+    color: #888;
+    font-weight: 500;
+  }
+
+  /* Disabled state (covers both active + ellipsis via the `disabled` attr) */
+  .pagination-page[disabled] {
+    cursor: default;
+  }
+</style>

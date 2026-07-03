@@ -1,0 +1,1882 @@
+{
+  "meta": {
+    "labels": {
+      "AMAN": "AMAN",
+      "SIAGA": "SIAGA",
+      "WASPADA": "WASPADA",
+      "BAHAYA": "BAHAYA"
+    },
+    "colors": {
+      "AMAN": {
+        "fill": "#dcfce7",
+        "text": "#16a34a",
+        "dot": "#16a34a"
+      },
+      "SIAGA": {
+        "fill": "#fef3c7",
+        "text": "#d97706",
+        "dot": "#f59e0b"
+      },
+      "WASPADA": {
+        "fill": "#fed7aa",
+        "text": "#ea580c",
+        "dot": "#f97316"
+      },
+      "BAHAYA": {
+        "fill": "#fee2e2",
+        "text": "#dc2626",
+        "dot": "#ef4444"
+      }
+    }
+  },
+  "provinces": {
+    "Aceh": {
+      "satker": [
+        {
+          "name": "BNNP NANGGROE ACEH DARUSSALAM",
+          "kabupaten": "Kabupaten Aceh Besar",
+          "kecamatan": "Indrapuri",
+          "desa": "Lamlueng",
+          "alamat": "Gampong Lamlueng di kecamatan Indrapuri, Kabupaten Aceh Besar, Aceh",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNNP NANGGROE ACEH DARUSSALAM",
+          "kabupaten": "Kabupaten Aceh Besar",
+          "kecamatan": "Seulimeum",
+          "desa": "Leungah",
+          "alamat": "Jl. Krueng Raya - Laweung, Desa Leungah, Kecamatan Seulimeum, Kabupaten Aceh Besar, Provinsi Aceh, dengan kode pos 23951",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN ACEH SELATAN",
+          "kabupaten": "Kabupaten Aceh Selatan",
+          "kecamatan": "Sawang",
+          "desa": "Lhok Pawoh",
+          "alamat": "Gampong Lhok Pawoh Kecamatan Sawang",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN GAYO LUES",
+          "kabupaten": "Kabupaten Gayo Lues",
+          "kecamatan": "Blangkejeren",
+          "desa": "Blangkejeren",
+          "alamat": "Simpang Kutapanjang- Blangkejeren, Kab. Gayo Lues",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN PIDIE JAYA",
+          "kabupaten": "Kabupaten Pidie Jaya",
+          "kecamatan": "Panteraja",
+          "desa": "Paurade",
+          "alamat": "Jln. B. Aceh - Medan Km. 145 Kode Pos 24185",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA Sabang",
+          "kabupaten": "Kota Sabang",
+          "kecamatan": "Sukakarya",
+          "desa": "Krueng Raya",
+          "alamat": "Jl. Paya seunara sabang",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KOTA LHOKSEUMAWE",
+          "kabupaten": "Kota Lhokseumawe",
+          "kecamatan": "Blang Mangat",
+          "desa": "Kuala",
+          "alamat": "45W3+PXF, Kuala Meuraksa, Kec. Blang Mangat, Kota Lhokseumawe, Aceh 24355",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA LANGSA",
+          "kabupaten": "Kota Langsa",
+          "kecamatan": "Langsa Baro",
+          "desa": "Alue Dua",
+          "alamat": "Jl. Utama Gampong, Kota Lansa",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN BIREUEN",
+          "kabupaten": "Kabupaten Bireuen",
+          "kecamatan": "Jeumpa",
+          "desa": "Salah Sirong Jaya",
+          "alamat": "Gampong Salah Sirong Jaya, Jeumpa, Bireuen",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN ACEH TAMIANG",
+          "kabupaten": "Kabupeten Aceh Tamiang",
+          "kecamatan": "Seruway",
+          "desa": "Paya Udang",
+          "alamat": "Jl. Gelung, Kecamatan Seruway",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN PIDIE",
+          "kabupaten": "Kabupaten Pidie",
+          "kecamatan": "Simpang Tiga",
+          "desa": "Mesjid Gigieng",
+          "alamat": "Meunasah Mesjid Gigieng, Kecamatan Simpang Tiga, Kabupaten Pidie, Aceh",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA BANDA ACEH",
+          "kabupaten": "Kota Banda Aceh",
+          "kecamatan": "Syiah Kuala",
+          "desa": "Ie Masen Kayee Adang",
+          "alamat": "Jln. Pang Raed, Gampong Ie Masen Kayee Adang, Kec. Syiah Kuala, Kota Banda Aceh, Prov Aceh",
+          "status": "SIAGA"
+        }
+      ]
+    },
+    "Sumatera Utara": {
+      "satker": [
+        {
+          "name": "BNNP SUMATERA UTARA",
+          "kabupaten": "Kota Medan",
+          "kecamatan": "Medan Maimun",
+          "desa": "Aur",
+          "alamat": "Jl. Kapten Maulana Lubis No 1 Medan 12740",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNNP SUMATERA UTARA",
+          "kabupaten": "Kota Medan",
+          "kecamatan": "Medan Tembung",
+          "desa": "Sidorejo",
+          "alamat": "Jl. Suluh No. 84 Medan",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN KARO",
+          "kabupaten": "Kabupaten Karo",
+          "kecamatan": "Kabanjahe",
+          "desa": "Samura",
+          "alamat": "G29+GWP, Samura, Kabanjahe, Karo Regency, Sumatera Utara 22171",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA BINJAI",
+          "kabupaten": "Kota Binjai",
+          "kecamatan": "Binjai Selatan",
+          "desa": "Binjai Estate",
+          "alamat": "Jl. Gn. Merapi No.1, Binjai Estate, Kec. Binjai Sel., Kota Binjai, Sumatera Utara 20714",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TANJUNG BALAI",
+          "kabupaten": "Kota Tanjung Balai",
+          "kecamatan": "Datuk Bandar",
+          "desa": "Pantai Johor",
+          "alamat": "Pantai Johor, Kec. Datuk Bandar, Kota Tanjung Balai, Sumatera Utara 21341",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA Gunungsitoli",
+          "kabupaten": "Kota GunungSitoli",
+          "kecamatan": "Gunungsitoli",
+          "desa": "Onozitoli Sifaoroasi",
+          "alamat": "Dusun I Desa Onozitoli Sifaoroasi",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN DELI SERDANG",
+          "kabupaten": "Kabupaten Deli Serdang",
+          "kecamatan": "Patumbak",
+          "desa": "Marindal 1",
+          "alamat": "Jl. Kebun Kopi, Marindal Satu, Kec. Patumbak, Kabupaten Deli Serdang, Sumatera Utara 20361",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA PEMATANG SIANTAR",
+          "kabupaten": "Kota Pematang Siantar",
+          "kecamatan": "Siantar Utara",
+          "desa": "Sukadame",
+          "alamat": "Jl Patuan Nagari No.01",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN LANGKAT",
+          "kabupaten": "Kabupaten Langkat",
+          "kecamatan": "Secanggang",
+          "desa": "Secanggang",
+          "alamat": "Jl. Besar Secanggang Dusun Pekan No. 168,Dusun IX Desa, Secanggang, Kec. Secanggang, Kabupaten Langkat, Sumatera Utara 20855",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN ASAHAN",
+          "kabupaten": "Kabupaten Asahan",
+          "kecamatan": "Tanjung Balai",
+          "desa": "Bagan Asahan",
+          "alamat": "Jl. Syech Ismail, Desa Bagan Asahan, Kec. Tanjung Balai",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN MANDAILING NATAL",
+          "kabupaten": "Kabupaten Mandailing Natal",
+          "kecamatan": "Siabu",
+          "desa": "Simangambat",
+          "alamat": "Jl. Lintas Sumatera, Simangambat, Kec. Siabu, Kabupaten Mandailing Natal, Sumatera Utara 22976",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN TAPANULI SELATAN",
+          "kabupaten": "Kabupaten Tapanuli Selatan",
+          "kecamatan": "Marancar",
+          "desa": "Huraba",
+          "alamat": "Desa Huraba Kecamatan Marancar Kabupaten Tapanuli Selatan",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SERDANG BEDAGAI",
+          "kabupaten": "Kabupaten Serdang Bedagai",
+          "kecamatan": "Tebing Tinggi",
+          "desa": "Paya Bagas",
+          "alamat": "Desa Paya Bagas Kec. Tebing Tinggi Kab. Serdang Bedagai",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KOTA TEBING TINGGI",
+          "kabupaten": "Kota Tebing Tinggi",
+          "kecamatan": "Bajenis",
+          "desa": "Berohol",
+          "alamat": "Jl.Setia Budi Lk.3 Kelurahan Berohol",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SIMALUNGUN",
+          "kabupaten": "Kabupaten Simalungun",
+          "kecamatan": "Sidamanik",
+          "desa": "Bukit Rejo",
+          "alamat": "Jl. Kantor Dusun Satu Bakkaran Batu, Bukit Rejo, Sidamanik, Kec. Sidamanik, Kab. Simalungun",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN LABUHANBATU UTARA",
+          "kabupaten": "Kabupaten Labuanbatu Utara",
+          "kecamatan": "Kualuh Hulu",
+          "desa": "Perkebunan Londut",
+          "alamat": "Jl. Sisingamangaraja, Perkebunan Londut, Kec. Kualuh Hulu, Kabupaten Labuhanbatu Utara, Sumatera Utara 21457",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BATU BARA",
+          "kabupaten": "Kabupaten Batu Bara",
+          "kecamatan": "Tanjung Tiram",
+          "desa": "Suka Maju",
+          "alamat": "Jl. Solo Desa, Sukamaju No.94, Suka Maju, Kec. Tj. Tiram, Kabupaten Batu Bara, Sumatera Utara 21253",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Sumatera Barat": {
+      "satker": [
+        {
+          "name": "BNNP SUMATERA BARAT",
+          "kabupaten": "Kota Padang",
+          "kecamatan": "Lubuk Begalung",
+          "desa": "Gates Nan XX",
+          "alamat": "295M+3HR, Gates Nan XX kec Lubuk Begalung, Tlk. Bayur, Kec. Padang Sel., Kota Padang, Sumatera Barat 25216",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA Sawahlunto",
+          "kabupaten": "Kota Sawahlunto",
+          "kecamatan": "Baringin",
+          "desa": "Talago Gunung",
+          "alamat": "Kantor Desa Talago Gunung Alamat: Unnamed Road, Talago Gn., Barangin, Kota Sawahlunto, Sumatera Barat 27355",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA PAYAKUMBUH",
+          "kabupaten": "Kota Payakumbuh",
+          "kecamatan": "Payakumbuh Utara",
+          "desa": "Ompang Tanah Sirah",
+          "alamat": "Jl.KH.Ahmad Dahlan RT 02 RW 02",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SOLOK",
+          "kabupaten": "Kabupaten Solok",
+          "kecamatan": "Lembang Jaya",
+          "desa": "Koto Laweh",
+          "alamat": "Jl. Raya Solok Bukik Sileh Km 17 Koto Laweh Kec. Lembang Jaya Sumbar 27383",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN PASAMAN BARAT",
+          "kabupaten": "Kabupaten Pasaman Barat",
+          "kecamatan": "Pasaman",
+          "desa": "Lingkuang Aua Timur",
+          "alamat": "Jln. Tuanku Sasak Jorong Simpang Empat",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Riau": {
+      "satker": [
+        {
+          "name": "BNNP RIAU",
+          "kabupaten": "Kota Pekanbaru",
+          "kecamatan": "Senapelan",
+          "desa": "Kampung Dalam",
+          "alamat": "Jl. Dr. Sutomo, Desa/Kelurahan Kampung Dalam, Kota Pekanbaru",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNNP RIAU",
+          "kabupaten": "Kota Pekanbaru",
+          "kecamatan": "Rumbai",
+          "desa": "Sri Meranti",
+          "alamat": "Jl. Sri Meranti, Rumbai, Kota Pekanbaru",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KUANTAN SINGINGI",
+          "kabupaten": "Kabupaten Kuantan Singingi",
+          "kecamatan": "Kuantan Tengah",
+          "desa": "Pintu Gobang",
+          "alamat": "Jl. Lintas Lubuk Jambi - Kari, Pintu Gobang, Kec. Kuantan Tengah, Kabupaten Kuantan Singingi, Riau 29511",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Pelalawan",
+          "kabupaten": "Kabupaten Pelalawan",
+          "kecamatan": "Bandar Petalangan",
+          "desa": "Sialang Bungkuk",
+          "alamat": "Jl. Imam Duaddin, Desa Sialang Bungkuk, Kec. Bandar Petalangan, Kabupaten Pelalawan, Riau 28353",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA PEKANBARU",
+          "kabupaten": "Kota Pekanbaru",
+          "kecamatan": "Pekanbaru Kota",
+          "desa": "Tanah Datar",
+          "alamat": "Jl. Muslimin No, Tanah Datar, Kecamatan Pekanbaru Kota, Riau 28156",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA DUMAI",
+          "kabupaten": "Kota Dumai",
+          "kecamatan": "Dumai Kota",
+          "desa": "Laksamana",
+          "alamat": "Jl. Cendrawasih No.24, Laksamana, Kec. Dumai Kota, Kota Dumai, Riau 28826",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Jambi": {
+      "satker": [
+        {
+          "name": "BNNP JAMBI",
+          "kabupaten": "Kabupaten Muaro Jambi",
+          "kecamatan": "Maro Sebo",
+          "desa": "Danau Kedap",
+          "alamat": "CHXR+HVW, Danau Kedap, Kec. Maro Sebo, Kabupaten Muaro Jambi, Jambi 36361",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TANJUNG JABUNG TIMUR",
+          "kabupaten": "Kabupaten Tanjung Jabung Timur",
+          "kecamatan": "Muara Sabak Barat",
+          "desa": "Nibung Putih",
+          "alamat": "Jl. Jend. Sudirman RT.07/01 Kel. Nibung Putih Kec. Muara Sabak Barat, Kabupaten Tanjung Jabung Timur, Jambi 36764",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA JAMBI",
+          "kabupaten": "Kota Jambi",
+          "kecamatan": "Alam Barajo",
+          "desa": "Rawa Sari",
+          "alamat": "Jl. Kapt. A. Bakaruddin, Rw. Sari, Kec. Kota Baru, Kota Jambi, Jambi 36361",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BATANGHARI",
+          "kabupaten": "Kabupaten Batanghari",
+          "kecamatan": "Bajubang",
+          "desa": "Mekar Sari Nes",
+          "alamat": "Jl. Merbau-Muara Bulian, RT.003, Desa Mekar Sari, Kecamatan Mersam, Kabupaten Batanghari, Jambi",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Sumatera Selatan": {
+      "satker": [
+        {
+          "name": "BNNP SUMATERA SELATAN",
+          "kabupaten": "Kota Palembang",
+          "kecamatan": "Seberang Ulu Dua",
+          "desa": "14 Ulu",
+          "alamat": "Jl. KH. Azhari No.281, RT.16, 14 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30264",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNNP SUMATERA SELATAN",
+          "kabupaten": "Kabupaten Ogan Ilir",
+          "kecamatan": "Indralaya",
+          "desa": "Tanjung Gelam",
+          "alamat": "Jalan Lintas Timur Km. 42 Indralaya",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN Ogan Ilir",
+          "kabupaten": "Kabupaten Ogan Ilir",
+          "kecamatan": "Pemulutan",
+          "desa": "Simpang Pelabuhan Dalam",
+          "alamat": "WP6G+3HM, Simpang Pelabuhan Dalam, Kec. Pemulutan, Kabupaten Ogan Ilir, Sumatera Selatan 30862",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA PAGARALAM",
+          "kabupaten": "Kota Pagar Alam",
+          "kecamatan": "Pagar Alam Utara",
+          "desa": "Bangun Rejo",
+          "alamat": "X6GF+RHR, Gg. Perintis, Bangun Rejo, Kec. Pagar Alam Utara, Kota Pagar Alam, Sumatera Selatan 31581",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA LUBUKLINGGAU",
+          "kabupaten": "Kota Lubuk Linggau",
+          "kecamatan": "Lubuk Linggau Timur II",
+          "desa": "Jawa Kanan SS",
+          "alamat": "PV59+465, Jawa Kanan, Kec. Lubuk Linggau Tim. II, Kota Lubuklinggau, Sumatera Selatan 31613",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN EMPAT LAWANG",
+          "kabupaten": "Kabupaten Empat Lawang",
+          "kecamatan": "Sikap Dalam",
+          "desa": "Puntang",
+          "alamat": "6R9R+J2C, Puntang, Kec. Sikap Dalam, Kabupaten Empat Lawang, Sumatera Selatan 31594",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA PRABUMULIH",
+          "kabupaten": "Kota Prabumulih",
+          "kecamatan": "Prabumulih Utara",
+          "desa": "Mangga Besar",
+          "alamat": "Jl. Mayor Iskandar No.3390, Mangga Besar, Kec. Prabumulih Utara, Kota Prabumulih, Sumatera Selatan 31113",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KABUPATEN MUARA ENIM",
+          "kabupaten": "Kabupaten Muara Enim",
+          "kecamatan": "Ujan Mas",
+          "desa": "Muara Gula Baru",
+          "alamat": "Jl. Lintas Prabumulih - Muara Enim, Muara Gula Baru, Kec. Ujan MAS, Kabupaten Muara Enim, Sumatera Selatan 31351",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN MUSI RAWAS",
+          "kabupaten": "Kabupaten Musi Rawas",
+          "kecamatan": "Muara Beliti",
+          "desa": "Durian Remuk",
+          "alamat": "Q287+G36, Desa Muara Beliti Baru, Kec. Muara Beliti, Kabupaten Musi Rawas, Sumatera Selatan 31661",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN OGAN KOMERING ILIR",
+          "kabupaten": "Kabupaten Ogan Komering Ilir",
+          "kecamatan": "Padamaran Timur",
+          "desa": "Kayu Labu",
+          "alamat": "Jl. Raya Kayulabu, Kayu Labu, Kec. Pedamaran Tim., Kabupaten Ogan Komering Ilir, Sumatera Selatan 30672",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN OGAN KOMERING ULU TIMUR",
+          "kabupaten": "Kabupaten Ogan Komering Ulu Timur",
+          "kecamatan": "Madang Suku II",
+          "desa": "Riang Bandung",
+          "alamat": "WF55+8RX, Sukanegara, Kec. Madang Suku II, Kabupaten Ogan Komering Ulu Timur, Sumatera Selatan 32366",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Lampung": {
+      "satker": [
+        {
+          "name": "BNNP LAMPUNG",
+          "kabupaten": "Kabupaten Lampung Tengah",
+          "kecamatan": "Bumi Ratu Nuban",
+          "desa": "Suka Jawa",
+          "alamat": "Jl. Simpang Dua No.01 Sukoharjo, Desa Sukajawa, Kecamatan Bumi Ratu Nuban, Kabupaten Lampung Tengah",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Tanggamus",
+          "kabupaten": "Kabupaten Tanggamus",
+          "kecamatan": "Wonosobo",
+          "desa": "Padang Ratu",
+          "alamat": "Jl. Pekon padang ratu, kecamatan wonosobo, kabupaten tanggamus",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN LAMPUNG SELATAN",
+          "kabupaten": "Kabupaten Lampung Selatan",
+          "kecamatan": "Candipuro",
+          "desa": "Titiwangi",
+          "alamat": "Jl. Majapahit No. 1, Desa Titiwangi, Kecamatan Candipuro, Kabupaten Lampung Selatan,",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA METRO",
+          "kabupaten": "Kota Metro",
+          "kecamatan": "Metro Utara",
+          "desa": "Karangrejo",
+          "alamat": "Jl. W.R. Supratman, Karangrejo, Kec. Metro Utara, Kota Metro, Lampung 34111",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN LAMPUNG TIMUR",
+          "kabupaten": "Kabupaten Lampung Timur",
+          "kecamatan": "Braja Selebah",
+          "desa": "Braja Gemilang",
+          "alamat": "QQWM+C26, Jl. Raya Braja Kencana, Braja Gemilang, Kec. Braja Slebah, Kabupaten Lampung Timur, Lampung 34196",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN WAY KANAN",
+          "kabupaten": "Kabupaten Way Kanan",
+          "kecamatan": "Baradatu",
+          "desa": "Tiuh Balak Pasar",
+          "alamat": "7GFW+GFW, Tiuh Balak Ps., Kec. Baradatu, Kabupaten Way Kanan, Lampung 34761",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Bangka Belitung": {
+      "satker": [
+        {
+          "name": "BNNP KEPULAUAN BANGKA BELITUNG",
+          "kabupaten": "Kabupaten Bangka Tengah",
+          "kecamatan": "Sungai Selan",
+          "desa": "Sungai Selan Atas",
+          "alamat": "Jl. Sungaiselan, Sungai Selan Atas, Kec. Sungai Selan, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33674",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Bangka",
+          "kabupaten": "Kabupaten Bangka",
+          "kecamatan": "Riau Silip",
+          "desa": "Silip",
+          "alamat": "Jl. Belinyu - Lumut No.16, Silip, Riau Silip, Bangka Regency, Bangka Belitung Islands 33253",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA PANGKAL PINANG",
+          "kabupaten": "Kota Pangkal Pinang",
+          "kecamatan": "Pangkal Balam",
+          "desa": "Lontong Pancur",
+          "alamat": "W42G+22W, Lontong Pancur, Kec. Pangkal Balam, Kota Pangkal Pinang, Kepulauan Bangka Belitung 33172",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BELITUNG",
+          "kabupaten": "Kabupaten Belitung",
+          "kecamatan": "Badau",
+          "desa": "Cerucuk",
+          "alamat": "Jl. Kematang Perai RT. 003 / RW. 002 Dusun Cerucuk Desa Cerucuk Kecamatan Badau Kabupaten Belitung Provinsi Kepulauan Bangka Belitung Kodepos, 33451",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN BANGKA SELATAN",
+          "kabupaten": "Kabupaten Bangka Selatan",
+          "kecamatan": "Toboali",
+          "desa": "Tanjung Ketapang",
+          "alamat": "XFP2+6MV, Tj. Ketapang, Kec. Toboali, Kabupaten Bangka Selatan, Kepulauan Bangka Belitung 33783",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Kepulauan Riau": {
+      "satker": [
+        {
+          "name": "BNNP KEPULAUAN RIAU",
+          "kabupaten": "Kota Batam",
+          "kecamatan": "Sei Beduk",
+          "desa": "Muka Kuning",
+          "alamat": "Perum Dam, Jl. Ahmad Yani, Muka Kuning, Kec. Sei Beduk, Kota Batam, Kepulauan Riau 29433",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNNP KEPULAUAN RIAU",
+          "kabupaten": "Kota Batam",
+          "kecamatan": "Sekupang",
+          "desa": "Tanjung Riau",
+          "alamat": "Jl. KH Ahmad Dahlan, Tj. Riau, Kec. Sekupang, Kota Batam, Kepulauan Riau 29422",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN KARIMUN",
+          "kabupaten": "Kabupaten Karimun",
+          "kecamatan": "Tebing",
+          "desa": "Tebing",
+          "alamat": "2CFF+MM8, Jl. MT. Haryono, Tebing, Kec. Tebing, Kabupaten Karimun, Kepulauan Riau",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BATAM",
+          "kabupaten": "Kota Batam",
+          "kecamatan": "Bengkong",
+          "desa": "Bengkong Laut",
+          "alamat": "Jl. Bengkong Laut, Kel. Bengkong Laut, Kec. Bengkong, Kota Batam",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA TANJUNG PINANG",
+          "kabupaten": "Kota Tanjung Pinang",
+          "kecamatan": "Bukit Bestari",
+          "desa": "Dompak",
+          "alamat": "VF8J+CMM, Dompak, Kec. Bukit Bestari, Kota Tanjung Pinang, Kepulauan Riau",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Bengkulu": {
+      "satker": [
+        {
+          "name": "BNNP BENGKULU",
+          "kabupaten": "Kota Bengkulu",
+          "kecamatan": "Teluk Segara",
+          "desa": "Malabero",
+          "alamat": "Jl. Pelabuhan Lama RT 10 RW 4  kecamatan Teluk segara kota bengkulu",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BENGKULU",
+          "kabupaten": "Kota Bengkulu",
+          "kecamatan": "Sungai Serut",
+          "desa": "Tanjung Agung",
+          "alamat": "Jl. Irian RT 02 Kelurahan Tanjung Agung Kecamatan Sungai Serut Kota Bengkulu",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Bengkulu Selatan",
+          "kabupaten": "Kabupaten Bengkulu Selatan",
+          "kecamatan": "Pino Raya",
+          "desa": "Selali",
+          "alamat": "RMC+2HG, Selali, Kec. Pino Raya, Kabupaten Bengkulu Selatan, Bengkulu",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "DKI Jakarta": {
+      "satker": [
+        {
+          "name": "BNNP DKI JAKARTA",
+          "kabupaten": "Kota Jakarta Barat",
+          "kecamatan": "Palmerah",
+          "desa": "Kota Bambu Selatan",
+          "alamat": "Jl. H. Sa'aman No.41, Kota Bambu Selatan, Palmerah, Jakarta Barat",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA JAKARTA SELATAN",
+          "kabupaten": "Kota Jakarta Selatan",
+          "kecamatan": "Cilandak",
+          "desa": "Cilandak Barat",
+          "alamat": "Jl. Terogong Raya No.1 11 10 9, RT.10/RW.10, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12430",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA JAKARTA TIMUR",
+          "kabupaten": "Kota Jakarta Timur",
+          "kecamatan": "Ciracas",
+          "desa": "Kelapa Dua Wetan",
+          "alamat": "MV6J+GWM, Jl. Raya Pkp, RT.1/RW.8, Klp. Dua Wetan, Kec. Ciracas, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 1373",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA Jakarta Utara",
+          "kabupaten": "Kota Jakarta Utara",
+          "kecamatan": "Tanjung Priok",
+          "desa": "Tanjung Priok",
+          "alamat": "Jl. Tenggiri No.47 4, RT.4/RW.8, Tj. Priok, Kec. Tj. Priok, Jkt Utara, Daerah Khusus Ibukota Jakarta 14310",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Banten": {
+      "satker": [
+        {
+          "name": "BNNP BANTEN",
+          "kabupaten": "Kabupaten Serang",
+          "kecamatan": "Mancak",
+          "desa": "Talaga",
+          "alamat": "W269+6JH, Talaga, Kec. Mancak, Kabupaten Serang, Banten 42165",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TANGERANG SELATAN",
+          "kabupaten": "Kota Tangerang Selatan",
+          "kecamatan": "Pondok Aren",
+          "desa": "Pondok Aren",
+          "alamat": "Jl. Raya Pd. Aren No.44, Pd. Aren, Kec. Pd. Aren, Kota Tangerang Selatan, Banten 15224",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA Cilegon",
+          "kabupaten": "Kota Cilegon",
+          "kecamatan": "Pulomerak",
+          "desa": "Mekarsari",
+          "alamat": "Jalan Puskesmas No. 27 Link. Gamblang, Mekarsari, Kec. Pulomerak, Kota Cilegon, Banten 42438",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TANGERANG",
+          "kabupaten": "Kota Tangerang",
+          "kecamatan": "Periuk",
+          "desa": "Periuk",
+          "alamat": "Jl. Moh toha KM 4,5 No. 19 Rt. 03 Rw. 04, Periuk, Kota Tangerang",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Jawa Barat": {
+      "satker": [
+        {
+          "name": "BNNP JAWA BARAT",
+          "kabupaten": "Kabupaten Indramayu",
+          "kecamatan": "Haurgeulis",
+          "desa": "Haurgeulis",
+          "alamat": "GWQV+R84, Jl. Alun-Alun Selatan, Haurgeulis, Kec. Haurgeulis, Kabupaten Indramayu, Jawa Barat 45264",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN BOGOR",
+          "kabupaten": "Kabupaten Bogor",
+          "kecamatan": "Klapanuggal",
+          "desa": "Nambo",
+          "alamat": "Jl. Raya Nambo, Nambo, Kec. Klapanunggal, Kabupaten Bogor, Jawa Barat 16710",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN CIANJUR",
+          "kabupaten": "Kabupaten Cianjur",
+          "kecamatan": "Bojongpicung",
+          "desa": "Bojongpicung",
+          "alamat": "Jl. Moch. Ali No. 69 RT 001/003 Desa Bojongpicung Kecamatan Bojongpicung Kabupaten Cianjur 43283",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BANDUNG",
+          "kabupaten": "Kota Bandung",
+          "kecamatan": "Cibeunying Kidul",
+          "desa": "Cicadas",
+          "alamat": "Jl. Sukamulus Cicadas No.257, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA CIREBON",
+          "kabupaten": "Kota Cirebon",
+          "kecamatan": "Lemah Wungkuk",
+          "desa": "Panjunan",
+          "alamat": "Jl. Sisingamangaraja, Panjunan, Kec. Kejaksan, Kota Cirebon, Jawa Barat 45123",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA CIMAHI",
+          "kabupaten": "Kota Cimahi",
+          "kecamatan": "Cimahi Tengah",
+          "desa": "Cigugur Tengah",
+          "alamat": "Jl. Abdul Halim No.24, Cigugur Tengah, Kec. Cimahi Tengah, Kota Cimahi, Jawa Barat 40522",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN Sukabumi",
+          "kabupaten": "Kabupaten Sukabumi",
+          "kecamatan": "Ciracap",
+          "desa": "Ujunggenteng",
+          "alamat": "Jl. Raya Ujunggenteng RT 002 /001 Desa Ujunggenteng Ciracap- Sukabumi",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN GARUT",
+          "kabupaten": "Kabupaten Garut",
+          "kecamatan": "Cibalong",
+          "desa": "Sancang",
+          "alamat": "Jl. Maranti No. 3 Desa Sancang Kecamatan Cibalong",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN KUNINGAN",
+          "kabupaten": "Kabupaten Kuningan",
+          "kecamatan": "Jalaksana",
+          "desa": "Jalaksana",
+          "alamat": "Jl. Raya Jalaksana, Maniskidul, Jalaksana, Kec. Kuningan, Kabupaten Kuningan, Jawa Barat 45554",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN CIAMIS",
+          "kabupaten": "Kabupaten Ciamis",
+          "kecamatan": "Ciamis",
+          "desa": "Imbanagara Raya",
+          "alamat": "Dusun Majalaya No.19, Imbanagara, Kec. Ciamis, Kabupaten Ciamis, Jawa Barat 46219",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA DEPOK",
+          "kabupaten": "Kota Depok",
+          "kecamatan": "Beji",
+          "desa": "Tanah Baru",
+          "alamat": "Jl. Palakali No.27, RT.7/RW.12, Tanah Baru, Kecamatan Beji, Kota Depok, Jawa Barat 16426",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KARAWANG",
+          "kabupaten": "Kabupaten Karawang",
+          "kecamatan": "Cilamaya Kulon",
+          "desa": "Pasirjaya",
+          "alamat": "Balai Desa Pasirjaya, Pasirjaya, Kec. Cilamaya Kulon, Karawang, Jawa Barat 41384",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BANDUNG BARAT",
+          "kabupaten": "Kabupaten Bandung Barat",
+          "kecamatan": "Saguling",
+          "desa": "Cikande",
+          "alamat": "Jl. Cikande No. 002 Ds. Cikande Kec. Saguling Kab. Bandung Barat",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TASIKMALAYA",
+          "kabupaten": "Kabupaten Tasikmalaya",
+          "kecamatan": "Mangkubumi",
+          "desa": "Mangkubumi",
+          "alamat": "Jl. AH Nasution Kelurahan Mangkubumi Kecamatan Mangkubumi",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SUMEDANG",
+          "kabupaten": "Kabupaten Sumedang",
+          "kecamatan": "Cimalaka",
+          "desa": "Trunamanggala",
+          "alamat": "5WXC+545, Trunamanggala, Kec. Cimalaka, Kabupaten Sumedang, Jawa Barat 45353",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Jawa Tengah": {
+      "satker": [
+        {
+          "name": "BNNP JAWA TENGAH",
+          "kabupaten": "Kota Semarang",
+          "kecamatan": "Ngaliyan",
+          "desa": "Purwoyoso",
+          "alamat": "Jl. Sriwidodo Utara 104, Purwoyoso, Kec. Ngaliyan, Kota Semarang, Jawa Tengah 50184",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN TEMANGGUNG",
+          "kabupaten": "Kabupaten Temanggung",
+          "kecamatan": "Candiroto",
+          "desa": "Kentengsari",
+          "alamat": "Q27H+42F, Limbangan, Kentengsari, Kec. Candiroto, Kabupaten Temanggung, Jawa Tengah 56257",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA Tegal",
+          "kabupaten": "Kota Tegal",
+          "kecamatan": "Tegal Barat",
+          "desa": "Muarareja",
+          "alamat": "Jl. Brawijaya No 121 RT 2 RW 2 Muarareja Kecamatan Tegal Barat",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Banyumas",
+          "kabupaten": "Kabupaten Banyumas",
+          "kecamatan": "Purwokerto Selatan",
+          "desa": "Berkoh",
+          "alamat": "Jl. Gerilya Timur No.26, Sokabaru, Berkoh, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Tengah 53146",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN CILACAP",
+          "kabupaten": "Kabupaten Cilacap",
+          "kecamatan": "Adipala",
+          "desa": "Adiraja",
+          "alamat": "Jl. Srandil No.210, Adireja Kulon, Adiraja, Kec. Adipala, Kabupaten Cilacap, Jawa Tengah 53271",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KENDAL",
+          "kabupaten": "Kabupaten Kendal",
+          "kecamatan": "Patebon",
+          "desa": "Purwokerto",
+          "alamat": "35CM+X7X, Sukup Wetan, Purwokerto, Kec. Patebon, Kabupaten Kendal, Jawa Tengah 51351",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BATANG",
+          "kabupaten": "Kabupaten Batang",
+          "kecamatan": "Batang",
+          "desa": "Kauman",
+          "alamat": "Jl. Dr. Wachidin, Kadilangu, Kauman, Kec. Batang, Kabupaten Batang, Jawa Tengah 51216",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN PURBALINGGA",
+          "kabupaten": "Kabupaten Purbalingga",
+          "kecamatan": "Kalimanah",
+          "desa": "Jompo",
+          "alamat": "Jl. Jompo-Karangtengah, RT 02 RW 03 Kec.Kalimanah, Kab. Purbalingga, Jawa Tengah 53371",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN MAGELANG",
+          "kabupaten": "Kabupaten Magelang",
+          "kecamatan": "Mertoyudan",
+          "desa": "Mertoyudan",
+          "alamat": "Jl. Sudiro No.17B, Prayudan, Mertoyudan, Kec. Mertoyudan, Kabupaten Magelang, Jawa Tengah 56172",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA SURAKARTA",
+          "kabupaten": "Kota Surakarta",
+          "kecamatan": "Laweyan",
+          "desa": "Karangasem",
+          "alamat": "Jl. Tj. Raya Gg. XI, RT.01/RW.05, Karangasem, Kec. Laweyan, Kota Surakarta, Jawa Tengah 57145",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "DI Yogyakarta": {
+      "satker": [
+        {
+          "name": "BNNP DAERAH ISTIMEWA YOGYAKARTA",
+          "kabupaten": "Kota Yogyakarta",
+          "kecamatan": "Jetis",
+          "desa": "Bumijo",
+          "alamat": "Jl. Tentara Zeni Pelajar No.8, Bumijo, Kec. Jetis, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55231",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN SLEMAN",
+          "kabupaten": "Kabupaten Sleman",
+          "kecamatan": "Godean",
+          "desa": "Sidorejo",
+          "alamat": "Jl. Ngapak - Kentheng No.KM, Area Sawah, Sidorejo, Kec. Godean, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55264",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA YOGYAKARTA",
+          "kabupaten": "Kota Yogyakarta",
+          "kecamatan": "Danurejan",
+          "desa": "Bausasran",
+          "alamat": "Jl. Ronodigdayan No.66, Bausasran, Kec. Danurejan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55211",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN BANTUL",
+          "kabupaten": "Kabupaten Bantul",
+          "kecamatan": "Dlingo",
+          "desa": "Terong",
+          "alamat": "Jl. Patuk - Dlingo KM.6,5, Terong I, Terong, Kec. Dlingo, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55783",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Jawa Timur": {
+      "satker": [
+        {
+          "name": "BNNP JAWA TIMUR",
+          "kabupaten": "Kabupaten Bojonegoro",
+          "kecamatan": "Bojonegoro",
+          "desa": "Kauman",
+          "alamat": "Jl. MH. Thamrin No.92 A, Kauman, Kec. Bojonegoro, Kabupaten Bojonegoro, Jawa Timur 62113",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Sumenep",
+          "kabupaten": "Kabupaten Sumenep",
+          "kecamatan": "Saronggi",
+          "desa": "Saronggi",
+          "alamat": "Jl. Kermata, Bon Malang, Saronggi, Kec. Saronggi, Kabupaten Sumenep, Jawa Timur 69467",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA Mojokerto",
+          "kabupaten": "Kota Mojokerto",
+          "kecamatan": "Prajuritkulon",
+          "desa": "Mentikan",
+          "alamat": "Jl. Prapanca No.61, Mergelo, Mentikan, Kec. Prajurit Kulon, Kota Mojokerto, Jawa Timur 61323",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA MALANG",
+          "kabupaten": "Kota Malang",
+          "kecamatan": "Lawokwaru",
+          "desa": "Ketawanggede",
+          "alamat": "Jl. Gajayana No.17b, Ketawanggede, Kec. Lowokwaru, Kota Malang, Jawa Timur 65144",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BATU",
+          "kabupaten": "Kota Batu",
+          "kecamatan": "Batu",
+          "desa": "Ngaglik",
+          "alamat": "Jl. Ikhwan Hadi, Ngaglik, Kec. Batu, Kota Batu, Jawa Timur 65311",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TULUNGAGUNG",
+          "kabupaten": "Kabupaten Tulungagung",
+          "kecamatan": "Kedungwaru",
+          "desa": "Rejoagung",
+          "alamat": "XW46+2R7, Rejoagung, Kec. Kedungwaru, Kabupaten Tulungagung, Jawa Timur 66229",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN NGANJUK",
+          "kabupaten": "Kabupaten Nganjuk",
+          "kecamatan": "Sawahan",
+          "desa": "Margopatut",
+          "alamat": "Jl. Dukuuh Joho, Desa Margopatut, Kecamatan Sawahan, Kabupaten Nganjuk, Jawa Timur 64475",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SIDOARJO",
+          "kabupaten": "Kabupaten Sidoarjo",
+          "kecamatan": "Gedangan",
+          "desa": "Tebel",
+          "alamat": "Jl. Balai Desa Tebel No 14, Dusun Tebel Barat, RT 02 RW 02, Tebel, Gedangan, Sidoarjo",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA SURABAYA",
+          "kabupaten": "Kota Surabaya",
+          "kecamatan": "Tandes",
+          "desa": "Balongsari",
+          "alamat": "Jl. Komplek Perumnas, Balongsari, Kec. Tandes, Surabaya, Jawa Timur 60186",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA KEDIRI",
+          "kabupaten": "Kota Kediri",
+          "kecamatan": "Mojoroto",
+          "desa": "Mrican",
+          "alamat": "Jl. Dworowati No.2, Mrican, Kec. Mojoroto, Kabupaten Kediri, Jawa Timur 64111",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN MALANG",
+          "kabupaten": "Kabupaten Malang",
+          "kecamatan": "Kepanjen",
+          "desa": "Kemiri",
+          "alamat": "Jl. Kemiri Kras, Bumiayu, Sengguruh, Kecamatan Kepanjen Kab. Malang Kode Pos 65163",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN GRESIK",
+          "kabupaten": "Kabupaten Gresik",
+          "kecamatan": "Cerme",
+          "desa": "Banjarsari",
+          "alamat": "Jl. Raya Banjarsari No.1, Beturing, Danau/Waduk, Kec. Cerme, Kabupaten Gresik, Jawa Timur 61171",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TRENGGALEK",
+          "kabupaten": "Kabupaten Trenggalek",
+          "kecamatan": "Durenan",
+          "desa": "Malasan",
+          "alamat": "Jl. Semeru No. 34, Malasan, Durenan, Boto Kidul, Malasan, Trenggalek, Kabupaten Trenggalek, Jawa Timur 66381",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KABUPATEN LUMAJANG",
+          "kabupaten": "Kabupaten Lumajang",
+          "kecamatan": "Rowokangkung",
+          "desa": "Rowokangkung",
+          "alamat": "Kranjan Timur RT. 08 Rw. 06 Desa Rowokangkung kecamatan Rowokangkung",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BLITAR",
+          "kabupaten": "Kabupaten Blitar",
+          "kecamatan": "Kanigoro",
+          "desa": "Kuningan",
+          "alamat": "Jl. Raya Kuningan, Desa Kuningan, Kecamatan Kanigoro, Kabupaten Blitar, Jawa Timur, dengan kode pos 66171",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KEDIRI",
+          "kabupaten": "Kabupaten Kediri",
+          "kecamatan": "Kayen Kidul",
+          "desa": "Baye",
+          "alamat": "Jl. Raya Baye Desa Baye Kecamatan Kayen Kidul Kabupaten Kediri",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN PASURUAN",
+          "kabupaten": "Kabupaten Pasuruan",
+          "kecamatan": "Rembang",
+          "desa": "Mojoparon",
+          "alamat": "Jl. Raya Rembang No.05, Badong, Mojoparon, Kec. Rembang, Pasuruan, Jawa Timur 67152",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TUBAN",
+          "kabupaten": "Kabupaten Tuban",
+          "kecamatan": "Semanding",
+          "desa": "Tegalagung",
+          "alamat": "33P2+9PJ, Dukoh, Tegalagung, Kec. Semanding, Kabupaten Tuban, Jawa Timur 62381",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Kalimantan Barat": {
+      "satker": [
+        {
+          "name": "BNNP KALIMANTAN BARAT",
+          "kabupaten": "Kota Pontianak",
+          "kecamatan": "Pontianak Barat",
+          "desa": "Sungai Jawi Luar",
+          "alamat": "Jl. Komodor Yos Sudarso No.54, Sungai Jawi Luar, Kec. Pontianak Bar., Kota Pontianak, Kalimantan Barat 78113",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNNP KALIMANTAN BARAT",
+          "kabupaten": "Kabupaten Kubu Raya",
+          "kecamatan": "Sungai Kakap",
+          "desa": "Sungai Kakap",
+          "alamat": "W5VJ+3F7, Sungai Kakap, Kec. Sungai Kakap, Kabupaten Kubu Raya, Kalimantan Barat 78381",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN BENGKAYANG",
+          "kabupaten": "Kabupaten Bengkayang",
+          "kecamatan": "Sungai Raya Kepulauan",
+          "desa": "Karimunting",
+          "alamat": "QV6P+5RR, Karimunting, Sungai Raya Kepulauan, Kabupaten Bengkayang, Kalimantan Barat 79271",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN SINTANG",
+          "kabupaten": "Kabupaten Sintang",
+          "kecamatan": "Sintang",
+          "desa": "Menyumbung Tengah",
+          "alamat": "Jl. Mensiku Jaya, Kapuas Kiri Hulu, Kec. Sintang, Kabupaten Sintang, Kalimantan Barat 78615",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA PONTIANAK",
+          "kabupaten": "Kota Pontianak",
+          "kecamatan": "Pontianak Timur",
+          "desa": "Dalam Bugis",
+          "alamat": "Jl. Tj. Raya 1, Dalam Bugis, Kec. Pontianak Tim., Kota Pontianak, Kalimantan Barat 78235",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA SINGKAWANG",
+          "kabupaten": "Kota Singkawang",
+          "kecamatan": "Singkawang Selatan",
+          "desa": "Pangmilang",
+          "alamat": "Jl. Trans SP 1, Pangmilang, Singkawang Selatan, Kota Singkawang, Kalimantan Barat.",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SANGGAU",
+          "kabupaten": "Kabupaten Sanggau",
+          "kecamatan": "Sekayam",
+          "desa": "Bungkang",
+          "alamat": "RFVP+47R, Bar., Bungkang, Kec. Sekayam, Kabupaten Sanggau, Kalimantan Barat 78556",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN MEMPAWAH",
+          "kabupaten": "Kabupaten Mempawah",
+          "kecamatan": "Sungai Kunyit",
+          "desa": "Sungai Kunyit Laut",
+          "alamat": "Jl. Raya Sungai Kunyit, Sungai Kunyit Laut, Sungai Kunyit, Kab. Mempawah, Kalimantan Barat 78371",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN KUBU RAYA",
+          "kabupaten": "Kabupaten Kubu Raya",
+          "kecamatan": "Sungai Raya",
+          "desa": "Parit Baru",
+          "alamat": "Jl. Pd. Indah Lestari E3 No.1, Sungai Raya, Kec. Sungai Raya, Kabupaten Kubu Raya, Kalimantan Barat 78391",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Kalimantan Tengah": {
+      "satker": [
+        {
+          "name": "BNNP KALIMANTAN TENGAH",
+          "kabupaten": "Kota Palangkaraya",
+          "kecamatan": "Sebangau",
+          "desa": "Bereng Bengkel",
+          "alamat": "Jl. Bereng Bengkel No.Kelurahan, Bereng Bengkel, Kec. Sebangau, Kota Palangka Raya, Kalimantan Tengah 74874",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA PALANGKARAYA",
+          "kabupaten": "Kota Palangkaraya",
+          "kecamatan": "Bukit Batu",
+          "desa": "Sei Gohong",
+          "alamat": "Jl. Karya Baru No.04, Sei Gohong, Kec. Bukit Batu, Kota Palangka Raya, Kalimantan Tengah 73112",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KOTA WARINGIN BARAT",
+          "kabupaten": "Kabupaten Kota Waringin Barat",
+          "kecamatan": "Arut Selatan",
+          "desa": "Raja Seberang",
+          "alamat": "Jl. Gusti Abdullah No. 97 Pangkalan Bun 74116, Kec. Arut Selatan",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Kalimantan Selatan": {
+      "satker": [
+        {
+          "name": "BNNP KALIMANTAN SELATAN",
+          "kabupaten": "Kota Banjarmasin",
+          "kecamatan": "Banjarmasin Timur",
+          "desa": "Kuripan",
+          "alamat": "Jl. Manggis No.52, Kuripan, Kec. Banjarmasin Tim., Kota Banjarmasin, Kalimantan Selatan 70235",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Barito Kuala",
+          "kabupaten": "Kabupaten Barito Kuala",
+          "kecamatan": "Cerbon",
+          "desa": "Bantuil",
+          "alamat": "Jl. H. M. Yunus, Bantuil, Kec. Cerbon, Kabupaten Barito Kuala, Kalimantan Selatan 70512",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BANJARMASIN",
+          "kabupaten": "Kota Banjarmasin",
+          "kecamatan": "Banjarmasin Timur",
+          "desa": "Sungai Lulut",
+          "alamat": "Komplek Rahayu, Jl. Pramuka No.6, Sungai Lulut, Kec. Banjarmasin Tim., Kota Banjarmasin, Kalimantan Selatan 70238",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BANJARBARU",
+          "kabupaten": "Kota Banjarbaru",
+          "kecamatan": "Liang Anggang",
+          "desa": "Landasan Ulin Barat",
+          "alamat": "Jl. Gubernur Soebarojo No.1 RT.12 RW.04 Landasan Ulin Barat Liang Anggang, Kayu Bawang, Kec. Gambut, Kabupaten Banjar, Kalimantan Selatan 70722",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BALANGAN",
+          "kabupaten": "Kabupaten Balangan",
+          "kecamatan": "Paringin Selatan",
+          "desa": "Murung Jambu",
+          "alamat": "Desa Murung Jambu, Kecamatan Paringin Selatan, Kabupaten Balangan, Provinsi Kalimantan Selatan, 71662",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN HULU SUNGAI SELATAN",
+          "kabupaten": "Kabupaten Hulu Sungai Selatan",
+          "kecamatan": "Kandangan",
+          "desa": "Gambah Luar Muka",
+          "alamat": "Jl. Ahmad Yani, Gambah Luar Muka, Kec. Kandangan, Kabupaten Hulu Sungai Selatan, Kalimantan Selatan 71215",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TANAH LAUT",
+          "kabupaten": "Kabupaten Tanah Laut",
+          "kecamatan": "Panyipatan",
+          "desa": "Batakan",
+          "alamat": "Jl. Pariwisata, Batakan, Kec. Panyipatan, Kabupaten Tanah Laut, Kalimantan Selatan 70871",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TABALONG",
+          "kabupaten": "Kabupaten Tabalong",
+          "kecamatan": "Tanjung",
+          "desa": "Kambitin Raya",
+          "alamat": "Kambitin Raya RT6 RW2, Tanjung, Kambitin Raya, Tabalong, Kabupaten Tabalong, Kalimantan Selatan 71515",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN HULU SUNGAI UTARA",
+          "kabupaten": "Kabupaten Hulu Sungai Utara",
+          "kecamatan": "Amuntai Selatan",
+          "desa": "Teluk Paring",
+          "alamat": "Jl. Nelayan, Tlk. Paring, Kec. Amuntai Sel., Kabupaten Hulu Sungai Utara, Kalimantan Selatan 71419",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Kalimantan Timur": {
+      "satker": [
+        {
+          "name": "BNNP KALIMANTAN TIMUR",
+          "kabupaten": "Kota Samarinda",
+          "kecamatan": "Samarinda Seberang",
+          "desa": "Tenun Samarinda",
+          "alamat": "Jl. Pulau Bendahara No. 1 RT. 3, Samarinda Kalimantan Timur",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA BALIKPAPAN",
+          "kabupaten": "Kota Balikpapan",
+          "kecamatan": "Balikpapan Barat",
+          "desa": "Baru Ilir",
+          "alamat": "Jl. Letjend. Suprapto no. 2 RT 6, telp. (0542) 731502 Balikpapan kode pos 76131",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA SAMARINDA",
+          "kabupaten": "Kota Samarinda",
+          "kecamatan": "Samarinda Ilir",
+          "desa": "Pelita",
+          "alamat": "Jl. Kyai H. Usman Ibrahim No.72, Pelita, Kec. Sungai Pinang, Kota Samarinda, Kalimantan Timur 75117",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BONTANG",
+          "kabupaten": "Kota Bontang",
+          "kecamatan": "Bontang Utara",
+          "desa": "Lok Tuan",
+          "alamat": "Jl. Slamet Riyadi, Lok Tuan, Kec. Bontang Utara, Kota Bontang, Kalimantan Timur 75321",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Kalimantan Utara": {
+      "satker": [
+        {
+          "name": "BNNP KALIMANTAN UTARA",
+          "kabupaten": "Kota Tarakan",
+          "kecamatan": "Tarakan Utara",
+          "desa": "Juata Permai",
+          "alamat": "Jl. Seranai III RT 20, Kelurahan Juata Permai, Kecamatan Tarakan Utara, Kota Tarakan",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNNP KALIMANTAN UTARA",
+          "kabupaten": "Kabupaten Tana Tidung",
+          "kecamatan": "Betayau",
+          "desa": "Bebakung",
+          "alamat": "Jl. Temanggung RT. 02 Desa Bebakung, Kecamatan Betayau, Kabupaten Tana Tidung.",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TARAKAN",
+          "kabupaten": "Kota Tarakan",
+          "kecamatan": "Tarakan Barat",
+          "desa": "Karang Anyar Pantai",
+          "alamat": "Jl. Hassanudin 1 No 161 RT 24, Kecamatan Tarakan Barat, Kota Tarakan",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN NUNUKAN",
+          "kabupaten": "Kabupaten Nunukan",
+          "kecamatan": "Nunukan",
+          "desa": "Nunukan Barat",
+          "alamat": "Jl. Bahari, RT 19, No 85, Kelurahan Nunukan Barat, Kecamatan Nunukan, Kabupaten Nunukan",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Sulawesi Utara": {
+      "satker": [
+        {
+          "name": "BNNP SULAWESI UTARA",
+          "kabupaten": "Kota Manado",
+          "kecamatan": "Tuminiting",
+          "desa": "Sidulang Satu",
+          "alamat": "Jl. Hasanuddin 6, Sindulang Satu, Kec. Tuminiting, Kota Manado, Sulawesi Utara",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Bolaang Mongondow",
+          "kabupaten": "Kabupaten Bolaang Mongondow",
+          "kecamatan": "Passi Barat",
+          "desa": "Otam",
+          "alamat": "Q7JV+CPV, Otam, Kec. Passi Bar., Kabupaten Bolaang Mongondow, Sulawesi Utara",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BITUNG",
+          "kabupaten": "Kota Bitung",
+          "kecamatan": "Maesa",
+          "desa": "Pakadoodan",
+          "alamat": "Lingk. II Kel. Pakadoodan, Pakadoodan, Kec. Maesa, Bitung, Sulawesi Utara",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA MANADO",
+          "kabupaten": "Kota Manado",
+          "kecamatan": "Paal Dua",
+          "desa": "Dendengan Luar",
+          "alamat": "Jln. Martadinata Raya No. 8  Kecamatan Paal Dua, Kota Manado Sulawesi Utara",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KEPULAUAN SANGIHE",
+          "kabupaten": "Kabupaten Kepulauan Sangihe",
+          "kecamatan": "Tabukan Tengah",
+          "desa": "Telengen",
+          "alamat": "Kampung Talengen Kecamatan Tabukan Tengah",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Sulawesi Tengah": {
+      "satker": [
+        {
+          "name": "BNNP SULAWESI TENGAH",
+          "kabupaten": "Kota Palu",
+          "kecamatan": "Palu Utara",
+          "desa": "Kayumalue Pajeko",
+          "alamat": "6VR7+8C8, Jl. Rata Lemba, Kayumalue Pajeko, Kec. Palu Utara, Kota Palu, Sulawesi Tengah 94145",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Banggai Kepulauan",
+          "kabupaten": "Kabupaten Banggai Kepulauan",
+          "kecamatan": "Tinangkung",
+          "desa": "Ambelang",
+          "alamat": "J63W+WFJ, Ambelang, Tinangkung, Kabupaten Banggai Kepulauan, Sulawesi Tengah 94885",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KABUPATEN MOROWALI",
+          "kabupaten": "Kabupaten Morowali",
+          "kecamatan": "Bungku Timur",
+          "desa": "Ululere",
+          "alamat": "8X99+2FP, Ululere, Kec. Bungku Tengah, Kabupaten Morowali, Sulawesi Tengah 94973",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA PALU",
+          "kabupaten": "Kota Palu",
+          "kecamatan": "Palu Utara",
+          "desa": "Kayumalue Ngapa",
+          "alamat": "Jl. Trans Sulawesi, Kayumalue Ngapa, Kec. Palu Utara, Kota Palu, Sulawesi Tengah 94146",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN DONGGALA",
+          "kabupaten": "Kabupaten Donggala",
+          "kecamatan": "Banawa Selatan",
+          "desa": "Surumana",
+          "alamat": "Jl. Pelabuhan Nomor 10 Surumana, Kecamatan Banawa Selatan Kab Donggala",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN POSO",
+          "kabupaten": "Kabupaten Poso",
+          "kecamatan": "Lage",
+          "desa": "Pandiri",
+          "alamat": "FPMX+JRF, Pandiri, Kec. Lage, Kabupaten Poso, Sulawesi Tengah 94661",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN TOJO UNA-UNA",
+          "kabupaten": "Kabupaten Tojo Una - Una",
+          "kecamatan": "Ampana Kota",
+          "desa": "Labiabae",
+          "alamat": "4HJ9+RFJ, Ampana, Kec. Ampana Kota, Kabupaten Tojo Una-Una, Sulawesi Tengah 94683",
+          "status": "SIAGA"
+        }
+      ]
+    },
+    "Sulawesi Selatan": {
+      "satker": [
+        {
+          "name": "BNNP SULAWESI SELATAN",
+          "kabupaten": "Kota Makassar",
+          "kecamatan": "Tallo",
+          "desa": "Lembo",
+          "alamat": "Jl. Sunu Kompleks Unhas Blok CX No. 1A, Lembo, Tallo, Makassar City, South Sulawesi 90215",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN TANA TORAJA",
+          "kabupaten": "Kabupaten Tana Toraja",
+          "kecamatan": "Makale",
+          "desa": "Tampo Makale",
+          "alamat": "WR5V+5MH, Kantor kelurahan Tampo, Kel, Tampo Makale, Kec. Makale, Kabupaten Tana Toraja, Sulawesi Selatan 91813",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Bone",
+          "kabupaten": "Kabupaten Bone",
+          "kecamatan": "Tanete Riattang",
+          "desa": "Watampone",
+          "alamat": "Jl. Orde Baru No.7, Watampone, Kec. Tanete Riattang, Kabupaten Bone, Sulawesi Selatan 92713",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA PALOPO",
+          "kabupaten": "Kota Palopo",
+          "kecamatan": "Wara Timur",
+          "desa": "Salotellue",
+          "alamat": "2632+W96, Salotellue, Kec. Wara Tim., Kota Palopo, Sulawesi Selatan",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Sulawesi Tenggara": {
+      "satker": [
+        {
+          "name": "BNNP SULAWESI TENGGARA",
+          "kabupaten": "Kota Kendari",
+          "kecamatan": "Kendari",
+          "desa": "Gunung Jati",
+          "alamat": "2HMP+V45, Gn. Jati, Kec. Kendari, Kota Kendari, Sulawesi Tenggara",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Muna",
+          "kabupaten": "Kabupaten Muna",
+          "kecamatan": "Duruka",
+          "desa": "Lagasa",
+          "alamat": "4PRH+22Q, Bone Balano, Kec. Duruka, Kabupaten Muna, Sulawesi Tenggara 93611",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KOLAKA",
+          "kabupaten": "Kabupaten Kolaka",
+          "kecamatan": "Wolo",
+          "desa": "Ulu Wolo",
+          "alamat": "Jl. Trans Sulawesi, Kecamatan Wolo, Kabupaten Kolaka, Sulawesi Tenggara",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA KENDARI",
+          "kabupaten": "Kota Kendari",
+          "kecamatan": "Mandonga",
+          "desa": "Alolama",
+          "alamat": "2GX7+GP5, Alolama, Kec. Mandonga, Kota Kendari, Sulawesi Tenggara 93112",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA BAU-BAU",
+          "kabupaten": "Kota Bau Bau",
+          "kecamatan": "Bungi",
+          "desa": "Liabuku",
+          "alamat": "JM29+2FG, Lorong Makmur, Liabuku, Kec. Bungi, Kota Bau-Bau, Sulawesi Tenggara 93758",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Sulawesi Barat": {
+      "satker": [
+        {
+          "name": "BNNP SULAWESI BARAT",
+          "kabupaten": "Kabupaten Mamuju",
+          "kecamatan": "Mamuju",
+          "desa": "Karema",
+          "alamat": "8V7G+269, Karema, Kec. Mamuju, Kabupaten Mamuju, Sulawesi Barat 91512",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN POLEWALI MANDAR",
+          "kabupaten": "Kabupaten Polewali Mandar",
+          "kecamatan": "Balanipa",
+          "desa": "Tammangalle",
+          "alamat": "F3X2+6Q9, Tamanggalle, Kec. Balanipa, Kabupaten Polewali Mandar, Sulawesi Barat 91354",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Maluku": {
+      "satker": [
+        {
+          "name": "BNNP MALUKU",
+          "kabupaten": "Kabupaten Maluku Tengah",
+          "kecamatan": "Leihitu",
+          "desa": "Hitulama",
+          "alamat": "C58G+7R8, Hitu Lama, Kec. Leihitu, Kabupaten Maluku Tengah, Maluku",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Buru Selatan",
+          "kabupaten": "Kabupaten Buru Selatan",
+          "kecamatan": "Namrole",
+          "desa": "Fatmite",
+          "alamat": "Desa Fatmite Kecamatan Namrole Kabupaten Buru Selatan",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TUAL",
+          "kabupaten": "Kota Tual",
+          "kecamatan": "Pulau Dullah Utara",
+          "desa": "Ohoitel",
+          "alamat": "Jl. Poros Ohoitel, samping Perumahan Imigrasi Kota Tual, Kecamatan Pulau Dullah Utara, Kota Tual",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Maluku Utara": {
+      "satker": [
+        {
+          "name": "BNNP MALUKU UTARA",
+          "kabupaten": "Kota Ternate",
+          "kecamatan": "Kota Ternate Utara",
+          "desa": "Salero",
+          "alamat": "Jl. Pahlawan, Kelurahan Salero, Kecamatan Ternate Utara, Kota Ternate, Provinsi Maluku Utara",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Pulau Morotai",
+          "kabupaten": "Kabupaten Pulau Morotai",
+          "kecamatan": "Morotai Timur",
+          "desa": "Sambiki Baru",
+          "alamat": "Jl. Lintas Morotai Unnamed Road, Sambiki Baru, Kec. Morotai Tim., Kabupaten Pulau Morotai, Maluku Utara",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA TIDORE KEPULAUAN",
+          "kabupaten": "Tidore Kepulauan",
+          "kecamatan": "Tidore",
+          "desa": "Gamtufkange",
+          "alamat": "Jl. Sultan Syaifuddin No. 50/1, Gamtufkange, Kecamatan Tidore, Kota Tidore Kepulauan, Maluku Utara",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN HALMAHERA UTARA",
+          "kabupaten": "Kabupaten Halmahera Utara",
+          "kecamatan": "Galela",
+          "desa": "Soa - Sio",
+          "alamat": "Jl. Sultan Syaifuddin, depan kantor lurah Soa-Sio (tangga fola ijo), Kecamatan Tidore",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Bali": {
+      "satker": [
+        {
+          "name": "BNNP BALI",
+          "kabupaten": "Kabupaten Badung",
+          "kecamatan": "Kuta",
+          "desa": "Tuban",
+          "alamat": "Jl.Raya Uluwatu No.111 Tuban, Kec.Kuta, Kab.Badung",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KOTA DENPASAR",
+          "kabupaten": "Kota Denpasar",
+          "kecamatan": "Denpasar Utara",
+          "desa": "Pemecutan Kaja",
+          "alamat": "Jl. Dr Setiabudi GG B No. 3 Pemecutan Kaja Denpasar Utara",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KABUPATEN BADUNG",
+          "kabupaten": "Kabupaten Badung",
+          "kecamatan": "Kuta Utara",
+          "desa": "Dalung",
+          "alamat": "Jl. Raya Dalung No.54D, Dalung, Kec. Kuta Utara, Kabupaten Badung, Bali 80351",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN GIANYAR",
+          "kabupaten": "Kabupaten Gianyar",
+          "kecamatan": "Blahbatuh",
+          "desa": "Saba",
+          "alamat": "Jl. Pantai Saba, Saba, Kec. Blahbatuh, Kabupaten Gianyar, Bali 80581",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN BULELENG",
+          "kabupaten": "Kabupaten Buleleng",
+          "kecamatan": "Seririt",
+          "desa": "Pangkung Paruk",
+          "alamat": "Jl. Pangkungparuk, Seririt, Buleleng Regency, Bali 81153",
+          "status": "AMAN"
+        },
+        {
+          "name": "BNN KABUPATEN KLUNGKUNG",
+          "kabupaten": "Kabupaten Klungkung",
+          "kecamatan": "Klungkung",
+          "desa": "Semarapura Klod",
+          "alamat": "Jl. Werkudara No.32, Semarapura Kelod Kangin, Kec. Klungkung, Kabupaten Klungkung, Bali 80715",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN KARANGASEM",
+          "kabupaten": "Kabupaten Karangasem",
+          "kecamatan": "Abang",
+          "desa": "Purwa Kerthi",
+          "alamat": "Jl. Setra, Purwakerti, Kec. Abang, Kabupaten Karangasem, Bali 80852",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Nusa Tenggara Barat": {
+      "satker": [
+        {
+          "name": "BNNP NUSA TENGGARA BARAT",
+          "kabupaten": "Kabupaten Lombok Tengah",
+          "kecamatan": "Praya Timur",
+          "desa": "Baleka",
+          "alamat": "Jl. Pendem, Beleka, Kec. Praya Tim., Kabupaten Lombok Tengah, Nusa Tenggara Bar. 83554",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Bima",
+          "kabupaten": "Kabupaten Bima",
+          "kecamatan": "Bolo",
+          "desa": "Tumpu",
+          "alamat": "GJ3J+578, Tumpu, Kec. Bolo, Kabupaten Bima, Nusa Tenggara Bar. 84162",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KOTA MATARAM",
+          "kabupaten": "Kota Mataram",
+          "kecamatan": "Sandubaya",
+          "desa": "Mandalika",
+          "alamat": "Jl. TGH Islahuddin Bukhori No.1, Mandalika, Kec. Sandubaya, Kota Mataram, Nusa Tenggara Bar. 83236",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN SUMBAWA BARAT",
+          "kabupaten": "Kabupaten Sumbawa Barat",
+          "kecamatan": "Maluk",
+          "desa": "Benete",
+          "alamat": "4Q3C+GVC, Benete, Kec. Maluk, Kabupaten Sumbawa Barat, Nusa Tenggara Bar. 84456",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN SUMBAWA",
+          "kabupaten": "Kabupaten Sumbawa",
+          "kecamatan": "Alas Barat",
+          "desa": "Lekong",
+          "alamat": "Jl. Lampuyen, Dusun Lekong Bawah, Desa Lekong, Kecamatan Alas Barat, Kabupaten Sumbawa",
+          "status": "SIAGA"
+        }
+      ]
+    },
+    "Nusa Tenggara Timur": {
+      "satker": [
+        {
+          "name": "BNNP NUSA TENGGARA TIMUR",
+          "kabupaten": "Kota Kupang",
+          "kecamatan": "Oebobo",
+          "desa": "Fatululi",
+          "alamat": "Jl. Shoping Centre RT 19 RW 6, Kel. Fatululi, Kec. Oebobo, Kota Kupang",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN Belu",
+          "kabupaten": "Kabupaten Belu",
+          "kecamatan": "Kakuluk Mesak",
+          "desa": "Kenebibi",
+          "alamat": "Jl. Ki Hajar Dewantara, Kenebibi, Kec. Kakuluk Mesak, Kabupaten Belu, Nusa Tenggara Timur",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA KUPANG",
+          "kabupaten": "Kota Kupang",
+          "kecamatan": "Alak",
+          "desa": "Nunbaun Sabu",
+          "alamat": "Jl. Sangkar Mas RT.010/003 Kel. Nunbaun Sabu Kecamatan Alak Kupang Nusa Tenggara Timur",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN ROTE NDAO",
+          "kabupaten": "Kabupaten Rote Ndao",
+          "kecamatan": "Loaholu",
+          "desa": "Oelua",
+          "alamat": "Oelua, Rote Barat Laut, Rote Ndao Regency, East Nusa Tenggara",
+          "status": "AMAN"
+        }
+      ]
+    },
+    "Gorontalo": {
+      "satker": [
+        {
+          "name": "BNNP GORONTALO",
+          "kabupaten": "Kota Gorontalo",
+          "kecamatan": "Dumbo Raya",
+          "desa": "Leato Utara",
+          "alamat": "Kelurahan Leato Utara, Kecamatan Dumbo Raya, Kota Gorontalo, Provinsi Gorontalo, memiliki kode pos 96119.",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN BOALEMO",
+          "kabupaten": "Kabupaten Boalemo",
+          "kecamatan": "Paguyaman",
+          "desa": "Bongo Nol",
+          "alamat": "Desa Bongo Nol kecamatan Paguyaman kabupaten Boalemo alamat Jl.trans Sulawesi desa bongo nol kode pos.96261",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KOTA GORONTALO",
+          "kabupaten": "Kota Gorontalo",
+          "kecamatan": "Kota Selatan",
+          "desa": "Biawu",
+          "alamat": "Jl. H. A. R. Koniyo No.62 B.Sc, Biawao, Kota Sel., Kota Gorontalo, Gorontalo 96133",
+          "status": "BAHAYA"
+        },
+        {
+          "name": "BNN KABUPATEN BONE BOLANGO",
+          "kabupaten": "Kabupaten Bone Bolango",
+          "kecamatan": "Botupingge",
+          "desa": "Timbuolo Tengah",
+          "alamat": "Jl. Sapta Marga Kec. Botupingge Kab. Bone Bolango",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN GORONTALO",
+          "kabupaten": "Kabupaten Gorontalo",
+          "kecamatan": "Tilango",
+          "desa": "Tenggela",
+          "alamat": "H2CG+JCH, Tenggela, Kec. Tilango, Kabupaten Gorontalo, Gorontalo 96181",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN GORONTALO UTARA",
+          "kabupaten": "Kabupaten Gorontalo Utara",
+          "kecamatan": "Anggrek",
+          "desa": "Tolongio",
+          "alamat": "QRXH+JFF, Tolongio, Kec. Anggrek, Kabupaten Gorontalo Utara, Gorontalo 96252",
+          "status": "BAHAYA"
+        }
+      ]
+    },
+    "Papua": {
+      "satker": [
+        {
+          "name": "BNNP PAPUA",
+          "kabupaten": "Kota Jayapura",
+          "kecamatan": "Jayapura Selatan",
+          "desa": "Argapura",
+          "alamat": "Jl. Seledri No.4, Argapura Bawah, Distrik Jayapura Selatan, Kota Jayapura, Papua",
+          "status": "WASPADA"
+        },
+        {
+          "name": "BNN KABUPATEN Mimika",
+          "kabupaten": "Kabupaten Mimika",
+          "kecamatan": "Mimika Baru",
+          "desa": "Wanagon",
+          "alamat": "Jl. Poros SP2-SP5, Kelurahan Wanagon, Distrik Mimika Baru, Kabupaten Mimika.",
+          "status": "SIAGA"
+        },
+        {
+          "name": "BNN KABUPATEN JAYAPURA",
+          "kabupaten": "Kabupaten Jayapura",
+          "kecamatan": "Depapre",
+          "desa": "Waiya",
+          "alamat": "Jl. Kampung Waiya, Kampung Waiya, Distrik Depapre, Kabupaten Jayapura, Papua",
+          "status": "WASPADA"
+        }
+      ]
+    },
+    "Papua Barat": {
+      "satker": [
+        {
+          "name": "BNNP PAPUA BARAT",
+          "kabupaten": "Kabupaten Manokwari",
+          "kecamatan": "Manokwari Barat",
+          "desa": "Padarni",
+          "alamat": "Jl. Jend. Sudirman, Padarni, Kec. Manokwari Bar., Kabupaten Manokwari, Papua Bar. 98312",
+          "status": "BAHAYA"
+        }
+      ]
+    }
+  }
+}

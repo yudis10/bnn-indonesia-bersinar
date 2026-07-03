@@ -1,0 +1,32 @@
+---
+interface Tab {
+  label: string
+  href: string
+}
+
+interface Props {
+  tabs: Tab[]
+  activeTab?: string
+}
+
+const { tabs, activeTab = tabs[0]?.label } = Astro.props
+---
+
+<div
+  class="flex items-center p-1 rounded-full"
+  style="background-color: rgba(169, 196, 224, 0.4);"
+>
+  {tabs.map((tab) => (
+    <a
+      href={tab.href}
+      aria-current={tab.label === activeTab ? "page" : undefined}
+      class={[
+        "px-4 py-2 rounded-full text-xs font-semibold text-black-light1 whitespace-nowrap transition-all lg:text-sm",
+        tab.label === activeTab ? "bg-white shadow-sm" : "",
+      ].join(" ")}
+      style={tab.label === activeTab ? "border: 1px solid #adc3ff;" : ""}
+    >
+      {tab.label}
+    </a>
+  ))}
+</div>

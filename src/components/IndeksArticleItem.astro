@@ -1,0 +1,52 @@
+---
+interface Props {
+  title: string
+  date: string
+  image: string
+  href: string
+  videoDuration?: string
+  photoCount?: number
+}
+
+const { title, date, image, href, videoDuration, photoCount } = Astro.props
+---
+
+<a href={href} class="group flex items-center gap-3.5 lg:gap-6 w-full">
+
+  <!-- Thumbnail -->
+  <div class="relative shrink-0 overflow-hidden rounded w-36 lg:w-52">
+    <div class="aspect-video">
+      <img
+        src={image}
+        alt={title}
+        loading="lazy"
+        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+      />
+    </div>
+    {videoDuration && (
+      <div class="absolute right-2 top-2 flex items-center gap-1 rounded-md bg-black/50 px-1.5 py-0.5">
+        <svg class="size-3 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+        </svg>
+        <span class="text-2xs font-semibold tracking-wide text-white">{videoDuration}</span>
+      </div>
+    )}
+    {!videoDuration && photoCount && (
+      <div class="absolute right-2 top-2 flex items-center gap-1 rounded-md bg-black/50 px-1.5 py-0.5">
+        <svg class="size-3 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zM9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+        </svg>
+        <span class="text-2xs font-semibold tracking-wide text-white">{photoCount}</span>
+      </div>
+    )}
+  </div>
+
+  <!-- Text -->
+  <div class="min-w-0 flex flex-1 flex-col gap-1 lg:gap-2">
+    <h3 class="capitalize font-bold leading-snug text-sm text-black-light1 line-clamp-2 group-hover:text-blue-light2 lg:text-lg">
+      {title}
+    </h3>
+    <p class="text-2xs text-black-light2 lg:text-xs">{date}</p>
+  </div>
+
+</a>

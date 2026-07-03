@@ -1,0 +1,82 @@
+---
+import { BASE_URL } from "@/consts"
+---
+
+<footer
+  class="flex flex-col items-center w-full mt-12 lg:mt-16"
+  style="background-image: linear-gradient(90deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.2) 100%), linear-gradient(141.72deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+>
+  <!-- Main content -->
+  <div class="flex flex-col gap-5 items-center pb-5 pt-5 lg:pt-8 w-full">
+
+    <!-- Logo + description -->
+    <div class="flex flex-col items-center px-5 lg:px-0 w-full">
+      <div class="flex flex-col gap-1 lg:gap-4 items-center w-full max-w-sm">
+        <div class="h-24 lg:h-28 w-28 lg:w-32 shrink-0">
+          <img
+            src={`${BASE_URL}/images/logo-indonesia-bersinar.webp`}
+            alt="Indonesia Bersinar"
+            class="w-full h-full object-contain"
+          />
+        </div>
+        <p class="whitespace-pre-line text-xs text-white text-center leading-normal">Kampanye BNN untuk melindungi, memulihkan, dan memperdayakan generasi Indonesia yang lebih cerah dan bebas narkoba.</p>
+      </div>
+    </div>
+
+    <!-- Social icons -->
+    <div class="lg:border-y lg:border-white/20 flex gap-2.5 lg:gap-5 items-center justify-center lg:py-4 w-full">
+
+        <a href="#">
+          <img src={`${BASE_URL}/images/socmed-facebook.png`} alt="Facebook" class="size-7" />
+        </a>
+        <a href="#">
+          <img src={`${BASE_URL}/images/socmed-twitter.png`} alt="Twitter X" class="size-7" />
+        </a>
+        <a href="#">
+          <img src={`${BASE_URL}/images/socmed-whatsapp.png`} alt="WhatsApp" class="size-7" />
+        </a>
+        <a href="#">
+          <img src={`${BASE_URL}/images/socmed-instagram.png`} alt="Instagram" class="size-7" />
+        </a>
+        <a href="#">
+          <img src={`${BASE_URL}/images/socmed-youtube.png`} alt="YouTube" class="size-7" />
+        </a>
+        <a href="#">
+          <img src={`${BASE_URL}/images/socmed-tiktok.png`} alt="TikTok" class="size-7" />
+        </a>
+
+    </div>
+
+    <!-- Contact info (desktop only) -->
+    <div class="hidden lg:flex gap-10 items-center justify-center w-full">
+
+      <!-- Hotline -->
+      <div class="flex gap-2.5 items-center">
+        <img src={`${BASE_URL}/images/icon-phone.svg`} alt="" class="size-4 shrink-0" />
+        <div class="flex flex-col text-white text-xs leading-normal py-px">
+          <span>Hotline 24/7</span>
+          <span>184</span>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="flex gap-2.5 items-center">
+        <img src={`${BASE_URL}/images/icon-email.svg`} alt="" class="size-4 shrink-0" />
+        <span class="text-white text-xs leading-normal whitespace-nowrap">bnnp_dki@bnn.go.id</span>
+      </div>
+
+      <!-- Address -->
+      <div class="flex gap-2.5 items-center">
+        <img src={`${BASE_URL}/images/icon-address.svg`} alt="" class="size-4 shrink-0" />
+        <p class="whitespace-pre-line text-white text-xs leading-normal max-w-xs">Jl. Tanah Abang II No.102, RT.5/RW.4, Cideng, Kecamatan Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10150.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Copyright bar -->
+  <div class="bg-black/10 border-t border-white/10 flex items-center justify-center py-3 lg:py-5 w-full">
+    <p class="text-xs text-white whitespace-nowrap">Copyright @ 2026 detikcom. All right reserved</p>
+  </div>
+</footer>

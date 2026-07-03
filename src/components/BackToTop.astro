@@ -1,0 +1,97 @@
+---
+// Floating back-to-top button. Appears after the user scrolls past one viewport.
+---
+
+<button
+  id="back-to-top"
+  type="button"
+  aria-label="Kembali ke atas"
+  class="back-to-top"
+>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"
+    />
+  </svg>
+</button>
+
+<style is:global>
+  .back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 24px;
+    z-index: 90;
+
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    padding: 9px;
+
+    background-color: rgba(91, 122, 226, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Hidden by default — JS toggles `.is-visible` */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+  }
+
+  .back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .back-to-top:hover {
+    background-color: rgba(91, 122, 226, 0.85);
+  }
+
+  .back-to-top:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+
+  .back-to-top svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  @media (min-width: 1024px) {
+    .back-to-top {
+      right: 28px;
+      bottom: 32px;
+    }
+  }
+</style>
+
+<script is:inline>
+  const btn = document.getElementById('back-to-top')
+  if (btn) {
+    const toggle = () => {
+      // Show after scrolling past one viewport height
+      if (window.scrollY > window.innerHeight * 0.6) {
+        btn.classList.add('is-visible')
+      } else {
+        btn.classList.remove('is-visible')
+      }
+    }
+
+    window.addEventListener('scroll', toggle, { passive: true })
+    toggle()
+
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    })
+  }
+</script>

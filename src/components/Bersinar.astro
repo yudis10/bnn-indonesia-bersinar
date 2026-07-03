@@ -1,0 +1,94 @@
+---
+import { BASE_URL } from "@/consts"
+
+const cards = [
+  {
+    title: "Desa Bersinar",
+    desc: "Desa Bersinar adalah program pemberdayaan masyarakat desa untuk menciptakan lingkungan yang tangguh terhadap ancaman narkoba melalui edukasi, pengawasan partisipatif, penguatan peran masyarakat, dan kolaborasi lintas sektor.",
+    photo: `${BASE_URL}/images/bersinar-photo-desa.webp`,
+  },
+  {
+    title: "Sekolah Bersinar",
+    desc: "Sekolah Bersinar merupakan program pembentukan lingkungan sekolah yang aman dan bebas narkoba melalui edukasi preventif, penguatan karakter pelajar, serta keterlibatan guru, orang tua, dan siswa.",
+    photo: `${BASE_URL}/images/bersinar-photo-sekolah.webp`,
+  },
+  {
+    title: "Kampus Bersinar",
+    desc: "Kampus Bersinar adalah program kolaboratif untuk menciptakan lingkungan perguruan tinggi yang bersih dari narkoba melalui kampanye edukasi, penguatan komunitas mahasiswa, serta pengembangan budaya hidup sehat dan produktif.",
+    photo: `${BASE_URL}/images/bersinar-photo-kampus.webp`,
+  },
+]
+---
+
+<section
+  id="program-bersinar"
+  class="relative flex flex-col items-center overflow-hidden py-10 lg:py-16"
+>
+  <!-- Subtle pink-lavender bg -->
+  <div
+    class="absolute inset-0"
+    style="background: linear-gradient(to right, #9796f0, #fbc7d4); opacity: 0.2;"
+  ></div>
+
+  <div class="relative flex w-full flex-col items-center gap-8 px-4 lg:max-w-4xl lg:px-0">
+
+    <!-- Section heading -->
+    <div class="flex flex-col items-center gap-2.5 text-center">
+      <div>
+        <p class="font-extrabold uppercase text-2xl lg:text-3xl text-black-nightblack">
+          Program Bersinar
+        </p>
+        <p class="font-normal text-base lg:text-xl text-black-nightblack">
+          (Bersih Narkoba)
+        </p>
+      </div>
+      <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+    </div>
+
+    <!-- Cards stacked vertically; each card: vertical on mobile, horizontal on desktop -->
+    <div class="flex w-full flex-col items-center gap-5 lg:gap-6">
+      {cards.map((card) => (
+        <div class="w-full rounded-3xl border-2 border-dashed border-white p-3">
+          <div
+            class="overflow-hidden rounded-xl"
+            style="background-image: linear-gradient(to bottom, rgba(255,255,255,0.8), rgba(255,255,255,0.7));"
+          >
+            <!-- Layout: column on mobile, row on desktop -->
+            <div class="flex flex-col lg:flex-row">
+
+              <!-- Image: full width on mobile, ~half on desktop -->
+              <div
+                class="w-full overflow-hidden lg:w-[365px] lg:shrink-0"
+                style="aspect-ratio: 16/9;"
+              >
+                <img
+                  src={card.photo}
+                  alt={card.title}
+                  loading="lazy"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+
+              <!-- Body -->
+              <div class="flex flex-1 flex-col gap-2.5 p-5">
+                <h3
+                  class="bg-clip-text text-lg font-bold leading-tight text-transparent lg:text-xl"
+                  style="background-image: linear-gradient(170deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+                >
+                  {card.title}
+                </h3>
+                <div
+                  class="h-[3px] w-full rounded-full"
+                  style="background-image: linear-gradient(178deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+                ></div>
+                <p class="whitespace-pre-line text-sm leading-relaxed text-black-light1">{card.desc}</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,306 @@
+---
+import { BASE_URL } from "@/consts"
+
+interface Props {
+  /** When true, hides the Bank Mandiri sponsor ad in the mobile drawer. */
+  oneAds?: boolean
+}
+const { oneAds = false } = Astro.props
+
+const currentPath = Astro.url.pathname
+
+// Home-base ensures trailing slash regardless of BASE_URL config (`/` or `/sub/`).
+const homeBase = BASE_URL.endsWith('/') ? BASE_URL : `${BASE_URL}/`
+
+const navLinks = [
+  { label: "Beranda", href: `${homeBase}#hero` },
+  { label: "Tentang BNN", href: `${homeBase}#tentang-bnn` },
+  // { label: "Program Bersinar", href: `${homeBase}#program-bersinar` },
+  { label: "Desa Bersinar", href: `${homeBase}#desa-bersinar` },
+  { label: "Layanan BNN", href: `${homeBase}#layanan-bnn` },
+  { label: "Galeri Foto", href: `${homeBase}#galeri-foto` },
+  { label: "Berita & Video", href: `${homeBase}#berita-video` },
+]
+
+const leftLinks = navLinks.slice(0, 3)
+const rightLinks = navLinks.slice(3)
+---
+
+<header class="sticky top-0 z-50 bg-white lg:fixed lg:top-0 lg:left-0 lg:right-0 lg:bg-transparent" x-data="{ open: false }">
+
+  <!-- ── Desktop ────────────────────────────────────────────────── -->
+  <div class="hidden lg:flex flex-col items-center pt-14 pb-3 px-8">
+
+    <!-- Pill nav -->
+    <nav
+      class="relative flex items-center justify-between bg-white border-2 border-black rounded-xl h-10 w-full max-w-5xl"
+      aria-label="Global"
+    >
+      <!-- Left links -->
+      <div class="flex items-center px-2.5 gap-3.5">
+        {leftLinks.map(link => {
+          const sectionId = link.href.split('#')[1]
+          return (
+            <a
+              href={link.href}
+              data-section={sectionId}
+              class="nav-section-link px-2.5 py-3 text-xs font-extrabold aria-selected:nav-gradient hover:nav-gradient uppercase whitespace-nowrap transition-colors"
+            >
+              {link.label}
+            </a>
+          )
+        })}
+      </div>
+
+      <!-- Logo (centered, overflows nav height) -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <a href={`${BASE_URL}`} class="pointer-events-auto relative">
+          <img
+            src={`${BASE_URL}/images/logo-indonesia-bersinar.webp`}
+            alt="Indonesia Bersinar"
+            class="h-32 w-auto object-contain"
+          />
+        </a>
+      </div>
+
+      <!-- Right links -->
+      <div class="flex items-center px-2.5 gap-3.5">
+        {rightLinks.map(link => {
+          const sectionId = link.href.split('#')[1]
+          return (
+            <a
+              href={link.href}
+              data-section={sectionId}
+              class="nav-section-link px-2.5 py-3 text-xs font-extrabold aria-selected:nav-gradient hover:nav-gradient uppercase whitespace-nowrap transition-colors"
+            >
+              {link.label}
+            </a>
+          )
+        })}
+      </div>
+    </nav>
+
+    <!-- Dashed divider -->
+    <div class="w-full max-w-245 mt-2 border-b-2 border-dashed border-black/70"></div>
+  </div>
+
+  <!-- ── Mobile header bar ──────────────────────────────────────── -->
+  <div class="flex lg:hidden items-center justify-between px-4 py-0.5 border-b-2 border-black">
+    <a href={`${BASE_URL}`}>
+      <img
+        src={`${BASE_URL}/images/logo-indonesia-bersinar.webp`}
+        alt="Indonesia Bersinar"
+        class="h-14 w-auto"
+      />
+    </a>
+    <!-- Burger button -->
+    <button
+      type="button"
+      @click="open = true"
+      class="flex items-center justify-center size-8 rounded-full shrink-0"
+      style="background-color: #fdb813;"
+      aria-label="Buka menu"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <g clip-path="url(#clip0_12_53)">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M14.5863 7.14868H0.807986C0.38273 7.14868 0 7.5346 0 7.9634C0 8.3922 0.425256 8.77812 0.807986 8.77812H14.5863C15.0541 8.77812 15.4368 8.3922 15.4368 7.9634C15.4368 7.5346 15.0115 7.14868 14.5863 7.14868ZM9.05795 12.3372H0.807986C0.38273 12.3372 0 12.7231 0 13.1519C0 13.5378 0.425256 13.9666 0.807986 13.9666H9.05795C9.48321 13.9666 9.86594 13.5378 9.86594 13.1519C9.86594 12.7231 9.48321 12.3372 9.05795 12.3372ZM0.807986 3.58964H14.5863C15.0541 3.58964 15.4368 3.20372 15.4368 2.77492C15.4368 2.389 15.0115 1.96021 14.5863 1.96021H0.807986C0.38273 1.96021 0 2.389 0 2.77492C0 3.20372 0.38273 3.58964 0.807986 3.58964Z" fill="white"/>
+        </g>
+        <defs>
+          <clipPath id="clip0_12_53">
+            <rect width="15.6818" height="15.6818" fill="white"/>
+          </clipPath>
+        </defs>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ── Mobile drawer ──────────────────────────────────────────── -->
+  <div
+    class="fixed inset-0 z-50 overflow-y-auto lg:hidden"
+    style="background-image: linear-gradient(102.16deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+    role="dialog"
+    aria-modal="true"
+    x-show="open"
+    x-transition:enter="transition ease-out duration-200"
+    x-transition:enter-start="opacity-0"
+    x-transition:enter-end="opacity-100"
+    x-transition:leave="transition ease-in duration-150"
+    x-transition:leave-start="opacity-100"
+    x-transition:leave-end="opacity-0"
+    x-cloak
+  >
+
+    <!-- White fade overlay -->
+    <div
+      class="absolute inset-0 pointer-events-none"
+      style="background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 0%, rgba(255, 255, 255, 0.71) 16.23%, rgba(255, 255, 255, 0.90) 37.17%);"
+    ></div>
+
+    <div class="relative flex flex-col min-h-full">
+      <button
+          type="button"
+          @click="open = false"
+          class="flex items-center justify-center size-8 rounded-full shrink-0 fixed top-3.5 right-4"
+          style="background-color: #fdb813;"
+          aria-label="Tutup menu"
+        >
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M1 1L13 13M13 1L1 13" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+      <!-- Sticky drawer header -->
+      <div class="flex items-center justify-center px-5 py-3">
+        <div class="flex flex-col">
+          <div class="flex items-center gap-4">
+            <img src={`${BASE_URL}/images/logo-bnn.webp`} alt="BNN" class="size-16" />
+            <div class="w-px h-11 bg-white shrink-0"></div>
+            <img
+              src={`${BASE_URL}/images/logo-indonesia-bersinar.webp`}
+              alt="Indonesia Bersinar"
+              class="h-20 w-auto"
+            />
+          </div>
+            <div class="w-full flex flex-col items-center mt-2 gap-1">
+              <p class="text-blue-light1 text-2xs text-center">didukung oleh :</p>
+              <div class="flex items-end gap-4.5">
+                <div class="ads-sponsor-header">
+                  <ins>
+                    <img src={`https://cdnstatic.detik.com/minisite/bnn-bersinar/logo-bri.webp`} alt="Bank BRI" height="20" style="height: 14px;" />
+                  </ins>
+                </div>
+                {!oneAds && (
+                  <div class="ads-sponsor-header">
+                    <ins>
+                      <img src={`https://cdnstatic.detik.com/minisite/bnn-bersinar/logo-mandiri.webp`} alt="Bank Mandiri" height="20" style="height: 22px;" />
+                    </ins>
+                  </div>
+                )}
+              </div>
+            </div>
+        </div>
+        <!-- Close button -->        
+      </div>
+
+      <!-- Menu body -->
+      <div class="flex flex-col px-8 pt-5 pb-8 gap-5">
+
+        <!-- Main menu -->
+        <p class="text-xs font-extrabold uppercase text-black-light1">Main Menu</p>
+        <div class="flex flex-col gap-4 pl-5">
+          {navLinks.map(link => {
+            const sectionId = link.href.split('#')[1]
+            return (
+              <a
+                href={link.href}
+                data-section={sectionId}
+                @click="open = false"
+                class="nav-section-link text-sm font-extrabold capitalize text-black-light1 aria-selected:nav-gradient"
+              >
+                {link.label}
+              </a>
+            )
+          })}
+        </div>
+
+        <!-- Kontak -->
+        <p class="text-xs font-extrabold uppercase text-black-light1">Kontak</p>
+        <div class="bg-white rounded-xl px-5 py-3 flex flex-col gap-1.5">
+          <!-- Phone -->
+          <div class="flex gap-2 items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="shrink-0" width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <g clip-path="url(#clip0_34_25741)">
+              <path d="M8.77917 2.91671C9.34893 3.02787 9.87256 3.30652 10.283 3.717C10.6935 4.12748 10.9722 4.65111 11.0833 5.22087L8.77917 2.91671ZM8.77917 0.583374C9.96291 0.714878 11.0668 1.24498 11.9095 2.08663C12.7522 2.92828 13.2837 4.03146 13.4167 5.21504L8.77917 0.583374ZM12.8333 9.87004V11.62C12.834 11.7825 12.8007 11.9433 12.7356 12.0922C12.6705 12.241 12.5751 12.3746 12.4554 12.4845C12.3357 12.5943 12.1943 12.6779 12.0404 12.73C11.8865 12.782 11.7235 12.8013 11.5617 12.7867C9.76666 12.5917 8.04242 11.9783 6.5275 10.9959C5.11807 10.1003 3.92311 8.90531 3.0275 7.49587C2.04166 5.97408 1.42814 4.24145 1.23667 2.43837C1.22209 2.27706 1.24126 2.11448 1.29296 1.96099C1.34466 1.80749 1.42775 1.66644 1.53695 1.54682C1.64615 1.4272 1.77905 1.33162 1.92721 1.26618C2.07537 1.20074 2.23553 1.16686 2.3975 1.16671H4.1475C4.4306 1.16392 4.70505 1.26417 4.9197 1.44877C5.13435 1.63337 5.27455 1.88972 5.31417 2.17004C5.38803 2.73008 5.52501 3.27996 5.7225 3.80921C5.80099 4.018 5.81797 4.24491 5.77145 4.46305C5.72492 4.6812 5.61684 4.88144 5.46 5.04004L4.71917 5.78087C5.54958 7.24128 6.75877 8.45047 8.21917 9.28087L8.96 8.54004C9.1186 8.3832 9.31884 8.27512 9.53699 8.22859C9.75514 8.18207 9.98205 8.19906 10.1908 8.27754C10.7201 8.47503 11.27 8.61201 11.83 8.68587C12.1134 8.72585 12.3722 8.86858 12.5571 9.08691C12.7421 9.30525 12.8404 9.58396 12.8333 9.87004Z" stroke="#333333" stroke-width="0.583333" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_34_25741">
+                <rect width="14" height="14" fill="white"/>
+              </clipPath>
+            </defs>
+          </svg>
+            <div class="flex flex-col text-xs text-black-light1 py-px">
+              <span class="font-normal">Hotline 24/7</span>
+              <span class="font-bold">184</span>
+            </div>
+          </div>
+          <!-- Email -->
+          <div class="flex gap-2 items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="shrink-0" width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2.33317 2.33337H11.6665C12.3082 2.33337 12.8332 2.85837 12.8332 3.50004V10.5C12.8332 11.1417 12.3082 11.6667 11.6665 11.6667H2.33317C1.6915 11.6667 1.1665 11.1417 1.1665 10.5V3.50004C1.1665 2.85837 1.6915 2.33337 2.33317 2.33337Z" stroke="#333333" stroke-width="0.583333" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12.8332 3.5L6.99984 7.58333L1.1665 3.5" stroke="#333333" stroke-width="0.583333" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+            <span class="text-xs text-black-light1 font-normal whitespace-nowrap">bnnp_dki@bnn.go.id</span>
+          </div>
+          <!-- Address -->
+          <div class="flex gap-2 items-start">
+            <svg xmlns="http://www.w3.org/2000/svg" class="shrink-0" width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M12.25 5.83337C12.25 9.91671 7 13.4167 7 13.4167C7 13.4167 1.75 9.91671 1.75 5.83337C1.75 4.44099 2.30312 3.10563 3.28769 2.12106C4.27226 1.1365 5.60761 0.583374 7 0.583374C8.39239 0.583374 9.72774 1.1365 10.7123 2.12106C11.6969 3.10563 12.25 4.44099 12.25 5.83337Z" stroke="#333333" stroke-width="0.583333" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7 7.58337C7.9665 7.58337 8.75 6.79987 8.75 5.83337C8.75 4.86688 7.9665 4.08337 7 4.08337C6.0335 4.08337 5.25 4.86688 5.25 5.83337C5.25 6.79987 6.0335 7.58337 7 7.58337Z" stroke="#333333" stroke-width="0.583333" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="text-xs text-black-light1 font-normal leading-normal">Jl. Tanah Abang II No.102, RT.5/RW.4, Cideng, Kecamatan Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10150.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</header>
+
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', function () {    
+    const navAnchors = document.querySelectorAll('header a[href]')
+    navAnchors.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        const href = a.getAttribute('href')
+        if (!href) return
+        let url
+        try { url = new URL(href, window.location.origin) } catch (_) { return }
+        if (url.origin !== window.location.origin) return
+        if (url.pathname !== window.location.pathname) return
+        if (!url.hash) return
+
+        const target = document.querySelector(url.hash)
+        if (!target) return
+
+        e.preventDefault()
+        target.scrollIntoView({ behavior: 'smooth' })
+        history.replaceState(null, '', url.hash)
+      })
+    })
+
+    const links = document.querySelectorAll('.nav-section-link[data-section]')
+
+    function setActive(id) {
+      links.forEach(function (link) {
+        if (link.dataset.section === id) link.setAttribute('aria-selected', 'true')
+        else link.removeAttribute('aria-selected')
+      })
+    }
+
+    const sectionIds = [...new Set([...links].map(function (l) { return l.dataset.section }).filter(Boolean))]
+    const sections = sectionIds
+      .map(function (id) { return document.getElementById(id) })
+      .filter(function (el) { return el !== null })
+    
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) setActive(entry.target.id)
+        })
+      },
+      { rootMargin: '-72px 0px -85% 0px', threshold: 0 }
+    )
+
+    sections.forEach(function (el) { observer.observe(el) })
+  })
+</script>
+
+
+<style is:global>
+  .ads-sponsor-header {
+    max-width: 88px;
+    max-height: 25px;
+  }
+</style>

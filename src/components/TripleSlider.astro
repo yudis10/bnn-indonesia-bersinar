@@ -1,0 +1,88 @@
+---
+import { BASE_URL } from "@/consts";
+
+const slides = [
+  {
+    image: `${BASE_URL}/images/bersinar-photo-kampus.webp`,
+    category: "Kampus Bersinar",
+    title: "Wujudkan lingkungan kampus yang sehat, aman dan berprestasi tanpa narkoba",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+  },
+  {
+    image: `${BASE_URL}/images/bersinar-photo-sekolah.webp`,
+    category: "Sekolah Bersinar",
+    title: "Pelajar berprestasi adalah pelajar yang memilih masa depan cerah, hidup sehat, dan menjauhi narkoba",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+  },
+  {
+    image: `${BASE_URL}/images/bersinar-photo-desa.webp`,
+    category: "Desa Bersinar",
+    title: "Warga kampung yang sehat, kompak, kreatif, dan bebas narkoba demi masa depan lebih baik",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+  },
+  {
+    image: `${BASE_URL}/images/bersinar-photo-kampus.webp`,
+    category: "Kampus Bersinar",
+    title: "Generasi muda yang sehat dan berprestasi adalah harapan dan masa depan bangsa Indonesia",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+  },
+  {
+    image: `${BASE_URL}/images/bersinar-photo-kampus.webp`,
+    category: "Kampus Bersinar",
+    title: "Wujudkan lingkungan kampus yang sehat, aman dan berprestasi tanpa narkoba",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+  },
+  {
+    image: `${BASE_URL}/images/bersinar-photo-sekolah.webp`,
+    category: "Sekolah Bersinar",
+    title: "Pelajar berprestasi adalah pelajar yang memilih masa depan cerah, hidup sehat, dan menjauhi narkoba",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+  },
+]
+---
+
+<div class="triple-slider">
+      <!-- Duplicate swipers will be created automatically -->
+
+      <!-- Main center swiper -->
+      <div class="swiper">
+        <div class="swiper-wrapper">
+            {slides.map(slide => (
+                <div class="swiper-slide">
+                    <a href="#" class="bg-white rounded-3xl p-3 flex flex-col gap-3">
+                        <div class="overflow-hidden rounded-xl aspect-video">
+                            <img
+                            src={slide.image}
+                            alt={slide.title}
+                            loading="lazy"
+                            class="w-full h-full object-cover"
+                            />
+                        </div>
+                        <div class="px-3 pb-2 flex flex-col gap-1">
+                            {/* <p class="text-xs font-semibold uppercase" style="color: #f7931d;">
+                            {slide.category}
+                            </p> */}
+                            <h3
+                            class="font-bold capitalize leading-snug lg:text-xl"
+                            style="color: #333; font-size: 16px;"
+                            >
+                            {slide.title}
+                            </h3>
+                            <p class="uppercase" style="color: #666; font-size: 11px;">
+                            {slide.date}
+                            </p>
+                        </div>
+                    </a>
+                </div>
+            ))}
+
+
+        </div>
+      </div>
+
+      <!-- Add Pagination -->
+      <div class="swiper-pagination"></div>
+      <!-- Add Navigation -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>

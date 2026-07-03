@@ -1,0 +1,51 @@
+---
+import { BASE_URL } from "@/consts"
+
+interface Props {
+  /** Override the livestream iframe URL. Defaults to the YouTube embed. */
+  videoSrc?: string
+}
+const { videoSrc = "https://www.youtube.com/embed/J7Lb_jgSgTY" } = Astro.props
+---
+
+<section id="livestreaming" class="relative flex flex-col items-center gap-8 overflow-hidden py-10 lg:py-16">
+
+  <!-- Subtle teal-to-purple bg -->
+  <div
+    class="absolute inset-0"
+    style="background-image: linear-gradient(130deg, rgba(1, 205, 219, 0.15) 3.33%, rgba(141, 75, 230, 0.15) 108.79%);"
+  ></div>
+
+  <div class="relative flex flex-col items-center gap-8 w-full px-4 lg:px-0 lg:max-w-5xl">
+
+    <!-- Heading -->
+    <div class="flex flex-col items-center gap-2.5 text-center">
+      <p class="font-extrabold uppercase text-2xl lg:text-3xl text-black-nightblack">Livestreaming</p>
+      <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+    </div>
+
+    <!-- Video column -->
+    <div class="flex flex-col gap-2.5 w-full lg:max-w-2xl">
+        <!-- Video + LIVE badge -->
+        <div class="relative aspect-video rounded-lg overflow-hidden *:size-full">
+          <iframe
+            src={videoSrc}
+            title="Embed BNN Indonesia Bersinar"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      <!-- Title + date -->
+      <div class="flex flex-col gap-0.5 px-1 lg:px-0">
+        <p class="font-bold text-base lg:text-xl text-black-light1 leading-snug">
+          Video BNN-Polri Gerebek Kampung Bahari Kedua Kali dalam Sepekan
+        </p>
+        <!-- <p class="text-2xs text-black-light2 uppercase lg:hidden">Senin, 25 Mar 2019 11:48 WIB</p> -->
+      </div>
+
+    </div>
+  </div>
+
+</section>

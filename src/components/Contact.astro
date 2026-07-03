@@ -1,0 +1,107 @@
+---
+import { BASE_URL } from "@/consts"
+
+const cards = [
+  {
+    icon: `${BASE_URL}/images/contact-icon-telepon.webp`,
+    label: "Telepon 24/7",
+    value: "184",
+    cover: `${BASE_URL}/images/contact-cover-hotline.webp`,
+    href: "tel:184",
+    target: "_self" as const,
+  },
+  {
+    icon: `${BASE_URL}/images/contact-icon-whatsapp.webp`,
+    label: "WhatsApp Support",
+    value: "0812 2167 5675",
+    cover: `${BASE_URL}/images/contact-cover-whatsapp.webp`,
+    href: "https://wa.me/6281221675675",
+    target: "_blank" as const,
+  },
+  {
+    icon: `${BASE_URL}/images/contact-icon-kantor.webp`,
+    label: "Layanan Rehabilitasi Gratis",
+    value: "Kantor Pusat BNN",
+    cover: `${BASE_URL}/images/contact-cover-kantor.webp`,
+    href: "https://www.google.com/maps/search/?api=1&query=Badan+Narkotika+Nasional+Pusat+Cawang+Jakarta+Timur",
+    target: "_blank" as const,
+  },
+]
+---
+
+<section
+  id="layanan-bnn"
+  class="relative flex flex-col items-center overflow-hidden py-10 lg:py-16"
+  style="background-image: linear-gradient(135deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+>
+
+  <div class="relative flex flex-col items-center gap-8 w-full px-4 lg:px-0 lg:max-w-5xl">
+
+    <!-- Heading -->
+    <div class="flex flex-col items-center gap-2.5 text-center">
+      <p class="font-extrabold uppercase text-2xl lg:text-3xl text-white">Kamu Tidak Sendirian</p>
+      <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+    </div>
+
+    <!-- Subtitle -->
+    <p class="whitespace-pre-line text-sm lg:text-base text-white text-center leading-relaxed lg:max-w-lg">Hubungi kami hari ini. Tim kami siap membantu kamu 24/7 dengan pendekatan yang ramah, profesional dan rahasia</p>
+
+    <!-- Cards -->
+    <div class="flex flex-col lg:flex-row items-center justify-center gap-5 lg:gap-8 w-full">
+      {cards.map(card => (
+        <a
+          href={card.href}
+          target={card.target}
+          rel={card.target === "_blank" ? "noopener noreferrer" : undefined}
+          aria-label={`${card.label} — ${card.value}`}
+          class="contact-card border-2 border-dashed rounded-3xl p-3 shrink-0 w-72 block transition-transform hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          style="border-color: #84c6e9;"
+        >
+          <div
+            class="flex flex-col items-center rounded-xl overflow-hidden w-full"
+            style="background: linear-gradient(to bottom, #ffffff, rgba(255,255,255,0.9));"
+          >
+            <!-- Cover image -->
+            <div class="w-full aspect-video overflow-hidden">
+              <img src={card.cover} alt={card.label} class="w-full h-full object-cover" />
+            </div>
+
+            <!-- Body: icon + text side-by-side -->
+            <div class="flex items-center justify-center gap-2 py-4 px-4 w-full">
+              <img
+                src={card.icon}
+                alt=""
+                class="size-11 shrink-0 object-contain"
+                loading="lazy"
+              />
+              <div class="flex flex-col items-start gap-0.5">
+                <p class="font-bold text-[13px] uppercase leading-tight text-black-light1">
+                  {card.label}
+                </p>
+                <p
+                  class="font-bold text-base bg-clip-text text-transparent whitespace-nowrap"
+                  style="background-image: linear-gradient(117deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+                >
+                  {card.value}
+                </p>
+              </div>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+
+  </div>
+  <div class="flex justify-center mt-7.5">
+    <a
+      href="https://boss.bnn.go.id/"
+      class="inline-flex items-center gap-1.5 rounded px-4 py-2 text-sm font-semibold text-white"
+      style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+    >
+      Info Layanan Lainnya
+      <svg class="size-4 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+      </svg>
+    </a>
+  </div>
+</section>

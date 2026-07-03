@@ -1,0 +1,134 @@
+---
+import { BASE_URL } from "@/consts"
+
+interface Props {
+  /** Override the main video iframe URL. Defaults to the 20detik embed. */
+  videoSrc?: string
+}
+const { videoSrc = "https://20.detik.com/embed/260505062" } = Astro.props
+
+const mainVideo = {
+  image: `${BASE_URL}/images/video-photo-main.webp`,
+  label: "Live Report",
+  title: "Kepala BNN RI Hadiri Pembukaan Rakornas Pemerintah Pusat dan Daerah 2026",
+  date: "Senin, 25 Mar 2026 11:48 WIB",
+  viewers: "1,541 sedang menonton",
+  href: "#",
+}
+
+const sideVideos = [
+  {
+    image: `${BASE_URL}/images/video-thumb-1.webp`,
+    duration: "06:23",
+    title: "Operasi Bersama Pemberantasan Dan Pemulihan Kampung Narkoba Sinergi BNN Polri TNI Pemerintah Daerah",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    href: "#",
+  },
+  {
+    image: `${BASE_URL}/images/video-thumb-2.webp`,
+    duration: "06:23",
+    title: "BNN Dorong Generasi Muda Hidup Sehat Lewat Turnamen Padel",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    href: "#",
+  },
+  {
+    image: `${BASE_URL}/images/video-thumb-3.webp`,
+    duration: "06:23",
+    title: "Kepala BNN Tegaskan Tidak Ada Wacana Legalisasi Ganja di Indonesia",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    href: "#",
+  },
+]
+---
+
+<section id="berita-video" class="bg-white py-9 lg:py-14">
+  <div class="mx-auto w-full max-w-6xl px-4 lg:px-6">
+    <div class="flex flex-col items-center gap-7">
+
+      <!-- Section heading -->
+      <div class="flex flex-col items-center gap-2.5">
+        <h2 class="text-center text-3xl font-extrabold leading-none text-black-light1 uppercase lg:text-4xl">
+          Video
+        </h2>
+        <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+      </div>
+
+      <!-- Content: single col on mobile, two-col on desktop -->
+      <div class="flex w-full flex-col gap-7 lg:flex-row lg:items-start">
+
+        <!-- Left: featured video + title -->
+        <div class="flex flex-col gap-2.5 lg:flex-1">
+
+          <!-- Video player mockup -->
+          <div class="group block overflow-hidden rounded-lg">            
+            <div class="relative aspect-video bg-black *:size-full">              
+              <iframe src={videoSrc} frameborder="0" width="420" scrolling="no" allowfullscreen="true" height="236"></iframe>              
+            </div>
+          </div>
+
+          <!-- Video title block -->
+          <div class="flex flex-col gap-0.5">
+            <!-- <p class="text-2xs font-semibold uppercase tracking-wider text-orange-light2">
+              {mainVideo.label}
+            </p> -->
+            <h3 class="font-bold leading-snug text-base text-black-light1 lg:text-xl">
+              {mainVideo.title}
+            </h3>
+            <p class="text-2xs text-black-light2">{mainVideo.date}</p>
+          </div>
+        </div>
+
+        <!-- Right: side video list + button -->
+        <div class="flex w-full flex-col gap-4 lg:w-105 lg:shrink-0">
+
+          {sideVideos.map((video) => (
+            <a href={video.href} class="group flex items-start gap-2.5">
+              <!-- Thumbnail with duration badge -->
+              <div class="relative w-36 shrink-0 overflow-hidden rounded lg:w-48">
+                <div class="aspect-video">
+                  <img
+                    src={video.image}
+                    alt={video.title}
+                    loading="lazy"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <!-- Duration badge -->
+                <div class="absolute right-2 top-2 flex items-center gap-1 rounded bg-black/50 px-1.5 py-0.5">
+                  <svg class="size-3 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+                  </svg>
+                  <span class="text-2xs font-semibold tracking-wide text-white">{video.duration}</span>
+                </div>
+              </div>
+
+              <!-- Title + date -->
+              <div class="min-w-0 flex flex-col gap-0.5 flex-1">
+                <h4 class="line-clamp-3 capitalize font-bold leading-snug text-xs text-black-light1 group-hover:text-blue-light2 lg:text-sm">
+                  {video.title}
+                </h4>
+                <p class="text-2xs text-black-light2">{video.date}</p>
+              </div>
+            </a>
+          ))}
+
+          <!-- Selengkapnya button -->
+          <div class="flex justify-center pt-1">
+            <a
+              href={`${BASE_URL}/video/`}
+              class="inline-flex items-center gap-1.5 rounded px-4 py-2 text-sm font-semibold text-white"
+              style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+            >
+              Selengkapnya
+              <svg class="size-4 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

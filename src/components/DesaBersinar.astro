@@ -1,0 +1,157 @@
+---
+import { BASE_URL } from "@/consts"
+import Map from "./Map.astro"
+
+const rehabPusat = [
+  { title: "Balai Besar Rehabilitasi BNN Lido Sukabumi", image: `${BASE_URL}/images/rehab-1-lido.webp` },
+  { title: "Balai Rehabilitasi Badokka Makasar", image: `${BASE_URL}/images/rehab-2-badokka.webp` },
+  { title: "Balai Rehabilitasi Tanah Merah Samarinda", image: `${BASE_URL}/images/rehab-3-tanahmerah.webp` },
+  { title: "Loka Rehabilitasi Kalianda Lampung", image: `${BASE_URL}/images/rehab-4-kalianda.webp` },
+  { title: "Loka Rehabilitasi Deli Serdang Medan", image: `${BASE_URL}/images/rehab-5-deliserdang.webp` },
+  { title: "Loka Rehabilitasi Batam", image: `${BASE_URL}/images/rehab-6-batam.webp` },
+]
+---
+
+<section id="desa-bersinar" class="relative flex flex-col items-center overflow-hidden py-10 lg:py-16" style="background: linear-gradient(180deg, #F9F9FF 0%, #FFF 100%);">
+
+  <div class="relative flex flex-col items-center gap-8 w-full px-4 lg:px-0 lg:max-w-5xl">
+
+    <!-- Heading -->
+    <div class="flex flex-col items-center gap-5 lg:max-w-2xl text-center">
+      <div class="flex flex-col items-center gap-2.5">
+        <div class="text-center">
+          <p class="font-extrabold uppercase text-2xl lg:text-3xl text-black-light1">Desa Bersinar</p>
+          <p class="font-normal text-base lg:text-xl text-black-light1">(Desa Bersih Narkoba)</p>
+        </div>
+        <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+      </div>
+
+      <!-- Description paragraphs -->
+      <p class="whitespace-pre-line text-sm lg:text-base text-black-light1 leading-relaxed text-justify">Desa Bersinar adalah satuan wilayah setingkat Kelurahan/Desa yang memiliki kriteria tertentu dimana terdapat pelaksanaan program Pencegahan dan Pemberantasan Penyalahgunaan dan Peredaran Gelap Narkoba (P4GN) yang dilaksanakan secara massif.
+        
+        Desa Bersinar ini direncanakan, dilaksanakan dan dievaluasi oleh dan untuk masyarakat, pemerintah, pemerintah daerah, pemerintah desa, lembaga non pemerintah dan swasta berperan dalam fasilitasi, pendampingan dan pembinaan.</p>
+    </div>
+
+    <h3 class="text-xl font-bold text-black-light1">Lokasi Rehabilitasi di Indonesia</h3>
+        
+    <div class="rehab-section w-full pt-2">
+      <div class="swiper rehab-swiper">
+        <div class="swiper-wrapper">
+          {rehabPusat.map((item) => (
+            <div class="swiper-slide rehab-slide">
+              <div class="rehab-card">
+                <div class="rehab-card-inner">
+                  <div class="overflow-hidden" style="aspect-ratio: 257/171;">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      class="h-full w-full object-cover"
+                    />
+                  </div>
+                  <div class="px-3 py-2.5">
+                    <p class="text-center text-sm font-bold leading-tight text-black-light1">
+                      {item.title}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div class="swiper-pagination rehab-pagination"></div>
+      </div>
+    </div>
+        
+    <!-- Map card -->
+    <Map />
+
+  </div>
+</section>
+
+<style is:global>
+  /* Rehab cards (shared by grid + swiper) — full-height chain so all cards
+     in a row match the tallest one even when titles wrap differently */
+  .rehab-slide {
+    display: flex;
+  }
+  .rehab-card {
+    width: 100%;
+    border: 2px dashed #e0e5e8;
+    border-radius: 24px;
+    padding: 12px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+  }
+  .rehab-card-inner {
+    border-radius: 12px;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom, #f3f8ff, #f5f9fe);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .rehab-card-inner > .px-3 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ── Mobile (<640px): standard swiper carousel ───────────────────── */
+  .rehab-section .rehab-swiper {
+    overflow: hidden;
+    padding-bottom: 28px;
+    width: 100%;
+  }
+  .rehab-section .rehab-slide {
+    height: auto;
+  }
+
+  /* Pagination dots — mobile only */
+  .rehab-section .rehab-pagination {
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+  }
+  .rehab-section .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background-color: #11c7d3;
+    opacity: 1;
+    margin: 0 4px !important;
+  }
+  .rehab-section .swiper-pagination-bullet-active {
+    background-color: #8d4be6;
+  }
+
+  /* ── ≥640px: swiper disabled, CSS Grid takes over ────────────────── */
+  @media (min-width: 640px) {
+    .rehab-section .rehab-swiper {
+      padding-bottom: 0;
+    }
+    .rehab-section .rehab-pagination {
+      display: none;
+    }
+    /* Override Swiper's flex + inline transform with a real grid */
+    .rehab-section .swiper-wrapper {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      transform: none !important;
+    }
+    .rehab-section .rehab-slide {
+      width: auto !important;
+      margin: 0 !important;
+    }
+  }
+
+  /* ── ≥1024px: 3 columns ─────────────────────────────────────────── */
+  @media (min-width: 1024px) {
+    .rehab-section .swiper-wrapper {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+  }
+</style>

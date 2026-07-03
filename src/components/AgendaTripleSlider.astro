@@ -1,0 +1,128 @@
+---
+import { BASE_URL } from "@/consts"
+
+const slides = [
+  { image: `${BASE_URL}/images/agenda-1.webp`, title: "War on Drugs Indonesia Bersinar", href: "#" },
+  { image: `${BASE_URL}/images/agenda-2.webp`, title: "Bersih Narkoba Hebatkan Bangsa", href: "#" },
+  { image: `${BASE_URL}/images/agenda-3.webp`, title: "Wujudkan Indonesia Bersinar", href: "#" },
+  { image: `${BASE_URL}/images/agenda-1.webp`, title: "War on Drugs Indonesia Bersinar", href: "#" },
+]
+---
+<section
+  id="agenda-kegiatan"
+  class="relative lg:py-10 overflow-hidden "
+  style="background: linear-gradient(180deg, #E9F2FF 0%, #F8FBFF 100%); border-bottom: 1px solid #e1edff;"
+>
+  <div class="triple-slider agenda-triple-slider">
+
+    <!-- Main center swiper -->
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        {slides.map((slide) => (
+          <div class="swiper-slide">
+            <a href={slide.href} class="agenda-card group block">
+              <div class="agenda-card-inner">
+                <div class="aspect-video overflow-hidden">
+                  <img
+                    src={slide.image}
+                    alt={slide.title}
+                    loading="lazy"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+              </div>
+            </a>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="swiper-pagination"></div>
+    <!-- Navigation -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>
+
+<style is:global>
+  .agenda-triple-slider {
+    /* max-width: 80rem; */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .agenda-triple-slider .triple-slider-main {
+    box-shadow: none;
+  }
+
+  .agenda-triple-slider::before,
+  .agenda-triple-slider::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 18%;
+    z-index: 5;
+    pointer-events: none;
+    display: none;
+  }
+  .agenda-triple-slider::before {
+    left: 0;
+    background: linear-gradient(to right, #eaf3ff 10%, rgba(248, 251, 255, 0) 100%);
+  }
+  .agenda-triple-slider::after {
+    right: 0;
+    background: linear-gradient(to left, #eaf3ff 10%, rgba(248, 251, 255, 0) 100%);
+  }
+  @media (min-width: 769px) {
+    .agenda-triple-slider::before,
+    .agenda-triple-slider::after {
+      display: block;
+    }
+  }
+
+  /* Desktop / tablet (where the side peeks appear) */
+  @media (min-width: 769px) {    
+    .agenda-triple-slider .swiper {
+      width: 90%;
+      max-width: 625px;
+    }
+    
+    .agenda-triple-slider .triple-slider-prev,
+    .agenda-triple-slider .triple-slider-next {
+      opacity: 0.12;
+    }
+    .agenda-triple-slider .triple-slider-prev {
+      right: calc(50% + 342.5px);
+      transform: translateY(-50%);
+    }
+    .agenda-triple-slider .triple-slider-next {
+      left: calc(50% + 342.5px);
+      transform: translateY(-50%);
+    }
+    .agenda-triple-slider .swiper-button-prev {
+      left: max(16px, calc(50% - 460px));
+      right: auto;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .agenda-triple-slider .swiper-button-next {
+      left: auto;
+      right: max(16px, calc(50% - 460px));
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+
+  /* Pagination is hidden on desktop in the agenda swiper */
+  @media (min-width: 1024px) {
+    .agenda-triple-slider .swiper-pagination {
+      display: none;
+    }
+    /* No dots → trim the extra bottom padding reserved for them */
+    .agenda-triple-slider {
+      padding-bottom: 24px;
+    }
+  }
+</style>

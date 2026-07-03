@@ -1,0 +1,82 @@
+---
+import { BASE_URL } from "@/consts"
+import TripleSlider from "./TripleSlider.astro"
+
+---
+<div id="galeri-foto" class="gallery-section py-10 bg-bnn-lightgray lg:py-16 px-4">
+  <div class="flex flex-col items-center gap-8">
+    <!-- Title -->
+    <div class="flex flex-col items-center gap-2.5 px-4">
+      <p
+        class="text-2xl font-extrabold uppercase text-center lg:text-3xl"
+        style="color: #333;"
+      >
+        Galeri Foto
+      </p>
+      <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+    </div>
+  </div>
+
+  <TripleSlider />
+
+  <!-- Selengkapnya button -->
+    <div class="w-full flex justify-center mt-5">
+      <a
+      href={`${BASE_URL}/foto/`}
+      class="inline-flex items-center gap-1.5 px-4 py-2 rounded text-sm font-semibold text-white"
+      style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%); border: 1px solid #01cddb;"
+    >
+      Selengkapnya
+      <svg viewBox="0 0 24 24" class="size-4 fill-white" aria-hidden="true">
+        <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+      </svg>
+    </a>
+    </div>
+
+
+</div>
+
+
+<style is:global>
+.swiper-carousel {
+  padding-bottom: 32px;
+  max-width: 1200px;
+}
+.swiper-carousel .swiper-slide {
+  width: 520px;
+  height: 380px;
+  border-radius: 8px;
+  background: #fff;
+  max-width: calc(100% - 48px);
+}
+.swiper-carousel .swiper-carousel-animate-opacity {
+  height: 100%;
+}
+.swiper-carousel .swiper-pagination-bullets {
+  bottom: 0;
+}
+.swiper-carousel img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.swiper-carousel .slide-content {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  bottom: 0;
+  padding: 88px 16px 24px;
+  box-sizing: border-box;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75));
+  border-radius: 0 0 8px 8px;
+}
+
+@media (max-width: 640px) {
+  .swiper-carousel .swiper-button-next,
+.swiper-carousel .swiper-button-prev {
+    display: none !important;
+  }
+}
+</style>

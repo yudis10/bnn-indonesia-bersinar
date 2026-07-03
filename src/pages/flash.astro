@@ -1,0 +1,104 @@
+---
+import { BASE_URL } from "@/consts"
+
+import MainLayout from "@/layouts/MainLayout.astro"
+import IndeksTabs from "@/components/IndeksTabs.astro"
+import IndeksPagination from "@/components/IndeksPagination.astro"
+
+const tabs = [
+  { label: "Berita", href: `${BASE_URL}/indeks` },
+  { label: "Video Flash", href: `${BASE_URL}/flash` },
+  { label: "Foto", href: `${BASE_URL}/foto` },
+  { label: "Video", href: `${BASE_URL}/video` },
+]
+
+const flashVideos = [
+  { image: `${BASE_URL}/images/flash-1.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-2.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-3.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-4.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-2.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-3.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-5.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-6.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-6.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-7.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-8.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+  { image: `${BASE_URL}/images/flash-1.webp`, duration: "06:23", href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang" },
+]
+---
+
+<MainLayout title="Video Flash — BNN Indonesia Bersinar">
+  <div class="relative min-h-screen">
+
+    <!-- Gradient background -->
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div class="absolute inset-0" style="background: linear-gradient(to right, #9796f0, #fbc7d4);"></div>
+      <div class="absolute inset-0" style="background: linear-gradient(to bottom, rgba(255,255,255,0.7) 0%, white 10%);"></div>
+    </div>
+
+    <div class="relative mx-auto w-full max-w-2xl px-4 py-9 lg:px-6 lg:pt-44 lg:pb-14">
+      <div class="flex flex-col items-center gap-7">
+
+        <!-- Heading row -->
+        <div class="flex w-full flex-col items-center gap-4 lg:flex-row lg:items-end lg:justify-between">
+
+          <!-- Title + back arrow (mobile only) -->
+          <div class="relative flex w-full items-center justify-center lg:w-auto lg:justify-start">
+            <a
+              href={`${BASE_URL}`}
+              aria-label="Kembali"
+              class="absolute left-0 flex size-8 items-center justify-center rounded-full lg:hidden"
+              style="background-image: linear-gradient(110deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+            >
+              <svg class="size-4 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+              </svg>
+            </a>
+            <div class="flex flex-col items-center gap-2.5 lg:items-start">
+              <h1 class="text-3xl font-extrabold uppercase leading-none text-black-light1 lg:text-4xl">
+                Indeks
+              </h1>
+              <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+            </div>
+          </div>
+
+          <!-- Tabs -->
+          <IndeksTabs tabs={tabs} activeTab="Video Flash" />
+
+        </div>
+
+        <!-- Video Flash grid: 2 cols on mobile, 4 cols on desktop -->
+        <ul class="grid grid-cols-2 md:grid-cols-3 gap-4 w-full lg:grid-cols-4">
+          {flashVideos.map((video) => (
+            <li class="relative overflow-hidden rounded-lg">
+              <a href={video.href} class="group block">
+                <!-- Portrait 9:16 image -->
+                <div style="aspect-ratio: 9/16; position: relative;">
+                  <img
+                    src={video.image}
+                    alt=""
+                    loading="lazy"
+                    class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <!-- Duration badge top-right -->
+                <div class="absolute right-2 top-2 flex items-center gap-1 rounded-md bg-black/50 px-1.5 py-0.5">
+                  <svg class="size-3 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+                  </svg>
+                  <span class="text-2xs font-semibold tracking-wide text-white">{video.duration}</span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <!-- Pagination -->
+        <IndeksPagination currentPage={1} totalPages={25} />
+
+      </div>
+    </div>
+
+  </div>
+</MainLayout>

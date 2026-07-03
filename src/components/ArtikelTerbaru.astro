@@ -1,0 +1,95 @@
+---
+import { BASE_URL } from "@/consts"
+
+const articles = [
+  {
+    title: "Lewat Padel Tournament, BNN Kampanye Anti-Narkotika untuk Anak Muda",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    image: `${BASE_URL}/images/artikel-photo-padel-tournament.webp`,
+    href: "#",
+  },
+  {
+    title: "Kepala BNN Tegaskan Tidak ada Wacana Legalisasi Ganja di Indonesia",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    image: `${BASE_URL}/images/artikel-photo-legalisasi-ganja.webp`,
+    href: "#",
+  },
+  {
+    title: "Kepala BNN Bicara Bahaya Narkotika: Membunuh Lebih Dahsyat Dari Teroris",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    image: `${BASE_URL}/images/artikel-photo-bahaya-narkotika.webp`,
+    href: "#",
+  },
+  {
+    title: "Lapas Kuningan Ikrar Bersih Gelar Razia Dan Tes Urine",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    image: `${BASE_URL}/images/artikel-photo-tes-urine.webp`,
+    href: "#",
+  },
+  {
+    title: "Cegah Narkoba Di Sekolah, BNN Lantik 3.717 Sobat Ananda Bersinar",
+    date: "Senin, 25 Mar 2026 11:48 WIB",
+    image: `${BASE_URL}/images/artikel-photo-sobat-ananda.webp`,
+    href: "#",
+  },
+]
+---
+
+<section class="relative z-10 bg-white pt-9 pb-12 lg:pt-14 lg:pb-16">
+  <div class="mx-auto w-full max-w-6xl px-4 lg:px-6">
+    <div class="flex flex-col items-center gap-7">
+
+      <!-- Section heading -->
+      <div class="flex flex-col items-center gap-2.5">
+        <h2 class="text-center text-3xl font-extrabold leading-none text-black-light1 uppercase lg:text-4xl">
+          Artikel Terbaru
+        </h2>
+        <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+      </div>
+
+      <!-- Articles list -->
+      <ul class="grid w-full grid-cols-1 gap-5 lg:grid-cols-4 lg:gap-6 lg:[&>li:nth-child(n+5)]:hidden">
+        {articles.map((article) => (
+          <li class="group/card">
+            <a
+              href={article.href}
+              class="group flex items-start gap-4 group-first/card:block lg:block"
+            >
+              <div class="aspect-video w-24 shrink-0 overflow-hidden rounded group-first/card:mb-2.5 group-first/card:w-full lg:mb-2.5 lg:w-full">
+                <img
+                  src={article.image}
+                  alt={article.title}
+                  loading="lazy"
+                  class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="min-w-0 flex flex-col gap-1">
+                <h3 class="line-clamp-3 capitalize font-bold leading-tight text-sm text-black-light1 group-first/card:text-base group-hover:text-blue-light2 lg:text-base">
+                  {article.title}
+                </h3>
+                <p class="text-xs text-black-light2">{article.date}</p>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <!-- Selengkapnya button -->
+       <div class="w-full flex justify-center">
+         <a
+           href={`${BASE_URL}/indeks/`}
+           class="flex items-center gap-0.5 overflow-hidden rounded border border-cyan-400 px-2.5 py-1.5"
+           style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+         >
+           <span class="text-xs font-semibold leading-4 tracking-wide text-white whitespace-nowrap">
+             Selengkapnya
+           </span>
+           <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+             <path d="M7.5 2.5L6.61875 3.38125L10.1062 6.875H2.5V8.125H10.1062L6.61875 11.6187L7.5 12.5L12.5 7.5L7.5 2.5Z" fill="white"/>
+           </svg>
+         </a>
+       </div>
+
+    </div>
+  </div>
+</section>

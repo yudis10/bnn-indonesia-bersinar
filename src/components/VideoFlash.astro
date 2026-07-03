@@ -1,0 +1,213 @@
+---
+import { BASE_URL } from "@/consts"
+
+const videos = [
+  {
+    image: `${BASE_URL}/images/video-flash-1.webp`,
+    duration: "06:23",
+    title: "Sinergi BNN Polri TNI Pemberantasan Narkoba",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+  {
+    image: `${BASE_URL}/images/video-flash-2.webp`,
+    duration: "06:23",
+    title: "BNN Dorong Generasi Muda Hidup Sehat",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+  {
+    image: `${BASE_URL}/images/video-flash-3.webp`,
+    duration: "06:23",
+    title: "Kepala BNN Tegaskan Tidak Ada Legalisasi Ganja",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+  {
+    image: `${BASE_URL}/images/video-flash-4.webp`,
+    duration: "06:23",
+    title: "Operasi Bersama Pemberantasan Kampung Narkoba",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+  {
+    image: `${BASE_URL}/images/video-flash-5.webp`,
+    duration: "06:23",
+    title: "BNN Lantik Sobat Ananda Bersinar Di Sekolah",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+  {
+    image: `${BASE_URL}/images/video-flash-6.webp`,
+    duration: "06:23",
+    title: "Rakornas Pemerintah Pusat Dan Daerah 2026",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+  {
+    image: `${BASE_URL}/images/video-flash-1.webp`,
+    duration: "06:23",
+    title: "Sinergi BNN Polri TNI Pemberantasan Narkoba",
+    href: "https://20.detik.com/detikupdate/20260123-260123098/video-momen-bnn-polda-sumut-gerebek-kampung-narkoba-di-deli-serdang",
+  },
+]
+---
+
+<section class="bg-bnn-lightgray py-9 lg:py-14">
+  <div class="mx-auto w-full max-w-6xl px-4 lg:px-6">
+    <div class="flex flex-col items-center gap-7">
+
+      <!-- Section heading -->
+      <div class="flex flex-col items-center gap-2.5">
+        <h2 class="text-center text-3xl font-extrabold leading-none text-black-light1 uppercase lg:text-4xl">
+          Video Flash
+        </h2>
+        <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+      </div>
+
+      <!-- Carousel wrapper (relative for nav arrows) -->
+      <div class="relative w-full">
+
+        <!-- Prev arrow -->
+        <button
+          id="vf-prev"
+          aria-label="Previous"
+          class="absolute cursor-pointer -left-4 top-1/2 z-10 hidden -translate-y-1/2 items-center justify-center size-9 rounded-full shadow-md lg:flex"
+          style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+        >
+          <svg class="size-5 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/>
+          </svg>
+        </button>
+
+        <!-- Scroll track -->
+        <ul
+          id="vf-track"
+          class="flex gap-3 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4 lg:gap-4"
+          style="-webkit-overflow-scrolling: touch; scrollbar-width: none;"
+        >
+          {videos.map((video) => (
+            <li class="shrink-0 w-36 snap-start lg:w-44">
+              <a href={video.href} class="group flex flex-col gap-2">
+                <!-- Portrait thumbnail -->
+                <div class="relative overflow-hidden rounded-lg" style="aspect-ratio: 9/16;">
+                  <img
+                    src={video.image}
+                    alt={video.title}
+                    loading="lazy"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                  <!-- Duration badge -->
+                  <div class="absolute right-2 top-2 flex items-center gap-1 rounded bg-black/50 px-1.5 py-0.5">
+                    <svg class="size-3 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+                    </svg>
+                    <span class="text-2xs font-semibold tracking-wide text-white">{video.duration}</span>
+                  </div>
+                </div>
+                <!-- Title -->
+                <h4 class="line-clamp-2 text-xs font-bold leading-snug text-black-light1 group-hover:text-blue-light2 lg:text-sm">
+                  {video.title}
+                </h4>
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <!-- Next arrow -->
+        <button
+          id="vf-next"
+          aria-label="Next"
+          class="absolute cursor-pointer -right-4 top-1/2 z-10 hidden -translate-y-1/2 items-center justify-center size-9 rounded-full shadow-md lg:flex"
+          style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+        >
+          <svg class="size-5 fill-white" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Dot indicators (mobile only) -->
+      <div id="vf-dots" class="flex items-center gap-1.5 lg:hidden">
+        {videos.map((_, i) => (
+          <button
+            aria-label={`Go to slide ${i + 1}`}
+            data-index={i}
+            class={`vf-dot block rounded-full transition-all duration-300 ${i === 0 ? "w-4 h-1.5" : "size-1.5 bg-black-light4"}`}
+            style={i === 0 ? "background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);" : ""}
+          />
+        ))}
+      </div>
+
+      <!-- Selengkapnya button -->
+      <a
+        href={`${BASE_URL}/flash/`}
+        class="inline-flex items-center gap-0.5 overflow-hidden rounded border border-cyan-400 px-2.5 py-1.5"
+        style="background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+      >
+        <span class="text-xs font-semibold leading-4 tracking-wide text-white whitespace-nowrap">
+          Selengkapnya
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M7.5 2.5L6.61875 3.38125L10.1062 6.875H2.5V8.125H10.1062L6.61875 11.6187L7.5 12.5L12.5 7.5L7.5 2.5Z" fill="white"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  #vf-track::-webkit-scrollbar {
+    display: none;
+  }
+</style>
+
+<script is:inline>
+  const track = document.getElementById("vf-track")
+  const dots = document.querySelectorAll(".vf-dot")
+  const prevBtn = document.getElementById("vf-prev")
+  const nextBtn = document.getElementById("vf-next")
+
+  const ACTIVE_STYLE = "background-image: linear-gradient(149deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+
+  function getCardWidth() {
+    const firstCard = track.querySelector("li")
+    if (!firstCard) return 160
+    const gap = parseInt(getComputedStyle(track).gap) || 12
+    return firstCard.offsetWidth + gap
+  }
+
+  function getActiveIndex() {
+    return Math.round(track.scrollLeft / getCardWidth())
+  }
+
+  function updateDots(activeIdx) {
+    dots.forEach(function(dot, i) {
+      if (i === activeIdx) {
+        dot.style.cssText = "width: 1rem; height: 0.375rem; border-radius: 9999px; " + ACTIVE_STYLE
+      } else {
+        dot.style.cssText = "width: 0.375rem; height: 0.375rem; border-radius: 9999px; background-color: #b3b3b3;"
+      }
+    })
+  }
+
+  if (track) {
+    track.addEventListener("scroll", function() {
+      updateDots(getActiveIndex())
+    }, { passive: true })
+
+    dots.forEach(function(dot) {
+      dot.addEventListener("click", function() {
+        const idx = Number(dot.dataset.index)
+        track.scrollTo({ left: idx * getCardWidth(), behavior: "smooth" })
+      })
+    })
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function() {
+        track.scrollBy({ left: -getCardWidth(), behavior: "smooth" })
+      })
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function() {
+        track.scrollBy({ left: getCardWidth(), behavior: "smooth" })
+      })
+    }
+  }
+</script>

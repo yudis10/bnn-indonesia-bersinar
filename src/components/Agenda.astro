@@ -1,0 +1,111 @@
+---
+import { BASE_URL } from "@/consts"
+
+interface Props {
+  oneAds?: boolean
+}
+
+const { oneAds = false } = Astro.props
+
+const allAgendaItems = [
+  {
+    image: `${BASE_URL}/images/agenda-1.webp`,
+    title: "War on Drugs Indonesia Bersinar",
+    href: "#",
+  },
+  {
+    image: `${BASE_URL}/images/agenda-2.webp`,
+    title: "Bersih Narkoba Hebatkan Bangsa",
+    href: "#",
+  },
+  {
+    image: `${BASE_URL}/images/agenda-3.webp`,
+    title: "Wujudkan Indonesia Bersinar",
+    href: "#",
+  },
+  {
+    image: `${BASE_URL}/images/agenda-1.webp`,
+    title: "War on Drugs Indonesia Bersinar",
+    href: "#",
+  },
+  // {
+  //   image: `${BASE_URL}/images/agenda-2.webp`,
+  //   title: "Bersih Narkoba Hebatkan Bangsa",
+  //   href: "#",
+  // },
+  // {
+  //   image: `${BASE_URL}/images/agenda-3.webp`,
+  //   title: "Wujudkan Indonesia Bersinar",
+  //   href: "#",
+  // },
+]
+
+// When oneAds is true, show only a single agenda content.
+const agendaItems = oneAds ? allAgendaItems.slice(0, 1) : allAgendaItems
+---
+
+<section
+  id="agenda-kegiatan"
+  class="relative py-9 lg:py-10 overflow-hidden"
+  style="background: linear-gradient(180deg, #E9F2FF 0%, #F8FBFF 100%); border-bottom: 1px solid #e1edff;"
+>
+  <div class="agenda-section relative w-full max-w-7xl mx-auto">
+    <!-- Swiper -->
+    <div class="swiper agenda-swiper">
+      <div class="swiper-wrapper">
+        {agendaItems.map((item) => (
+          <div class="swiper-slide agenda-slide">
+            <a
+              href={item.href}
+              class="agenda-card group block"
+            >
+              <div class="agenda-card-inner">
+                <div class="aspect-video overflow-hidden">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    loading="lazy"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+              </div>
+            </a>
+          </div>
+        ))}
+      </div>
+
+      <!-- Pagination dots (mobile only) -->
+      {agendaItems.length > 1 && (
+        <div class="swiper-pagination agenda-pagination"></div>
+      )}
+    </div>
+
+    {agendaItems.length > 1 && (
+      <>
+        <!-- Edge blur gradients (desktop only) -->
+        <div class="agenda-edge agenda-edge-left" aria-hidden="true"></div>
+        <div class="agenda-edge agenda-edge-right" aria-hidden="true"></div>
+
+        <!-- Nav arrows (desktop only) -->
+        <button
+          type="button"
+          class="agenda-nav agenda-nav-prev"
+          aria-label="Sebelumnya"
+        >
+          <svg viewBox="0 0 24 24" class="size-5 fill-white" aria-hidden="true">
+            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="agenda-nav agenda-nav-next"
+          aria-label="Berikutnya"
+        >
+          <svg viewBox="0 0 24 24" class="size-5 fill-white" aria-hidden="true">
+            <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+          </svg>
+        </button>
+      </>
+    )}
+  </div>  
+</section>

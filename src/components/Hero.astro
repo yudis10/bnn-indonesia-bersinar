@@ -1,0 +1,80 @@
+---
+import { BASE_URL } from "@/consts"
+---
+
+<section
+  id="hero"
+  class="relative flex flex-col items-center gap-6 overflow-hidden border-b-4 px-4 py-8 lg:pt-44 lg:pb-16"
+  style="border-bottom-color: #fdb813; background-image: linear-gradient(123deg, rgb(17, 199, 211) 3.33%, rgb(141, 75, 230) 108.79%);"
+>
+
+  <!-- Main content row (stacked on mobile, horizontal on desktop) -->
+  <div class="relative flex flex-col items-center gap-6 w-full lg:flex-row lg:items-center lg:gap-16 lg:max-w-5xl">
+
+    <!-- Left: text content -->
+    <div class="flex flex-col items-center gap-3 text-center lg:items-start lg:text-left lg:flex-1">
+      <img src={`${BASE_URL}/images/logo-bnn.webp`} alt="BNN" class="size-16 lg:size-24" />
+      <h1 class="font-extrabold uppercase text-4xl lg:text-5xl leading-tight text-white">
+        Indonesia <span style="color: #fcc43f;">Bersinar</span>
+      </h1>
+      <p class="whitespace-pre-line text-sm text-white leading-relaxed max-w-xs lg:max-w-none">BNN hadir untuk melindungi, memulihkan, dan memberdayakan generasi Indonesia. Kami bukan hanya penegak hukum, tapi mitra Anda untuk masa depan yang lebih cerah dan bebas narkoba.</p>
+      <div class="h-1 w-20" style="background-color: #fcd373;"></div>
+    </div>
+
+    <!-- Right: 3 card columns -->
+    <div class="flex gap-2 lg:gap-5 items-center shrink-0">
+
+      <!-- Col 1: stat (10K+) top, photo (runner) bottom -->
+      <div class="flex flex-col gap-1.5 lg:gap-3 p-1.5 lg:p-3 rounded-3xl border-2 border-dashed border-blue-light4 flex-1 lg:flex-none lg:w-53">
+        <!-- <div class="flex items-center justify-center gap-1 lg:gap-2 rounded-xl h-14 lg:h-24 px-2 lg:px-3 shrink-0" style="background: linear-gradient(to bottom, rgba(255,255,255,0.9), rgba(255,255,255,0.95));">
+          <img src={`${BASE_URL}/images/hero-icon-robot.webp`} alt="" class="size-7 lg:size-12 shrink-0" />
+          <div class="flex flex-col items-start">
+            <p class="font-extrabold uppercase text-sm lg:text-3xl leading-none bg-clip-text text-transparent" style="background-image: linear-gradient(127deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);">10K+</p>
+            <p class="text-2xs lg:text-sm font-medium text-black-light1 leading-none mt-0.5">Terbantu</p>
+          </div>
+        </div> -->
+        <div class="rounded-xl overflow-hidden h-36 lg:h-80">
+          <img src={`${BASE_URL}/images/hero-photo-main.webp`} alt="" class="w-full h-full object-cover object-left" />
+        </div>
+      </div>
+
+      <!-- Col 2: photo (woman) top, stat (50+) bottom -->
+      <div class="flex flex-col gap-1.5 lg:gap-3 p-1.5 lg:p-3 rounded-3xl border-2 border-dashed border-blue-light4 flex-1 lg:flex-none lg:w-53">
+        <div class="rounded-xl overflow-hidden h-36 lg:h-80">
+          <img src={`${BASE_URL}/images/hero-photo-woman.webp`} alt="" class="w-full h-full object-cover object-center" />
+        </div>
+        <!-- <div class="flex items-center justify-center gap-1 lg:gap-2 rounded-xl h-14 lg:h-24 px-2 lg:px-3 shrink-0" style="background: linear-gradient(to bottom, rgba(255,255,255,0.85), rgba(255,255,255,0.9));">
+          <img src={`${BASE_URL}/images/hero-icon-code.webp`} alt="" class="size-7 lg:size-12 shrink-0" />
+          <div class="flex flex-col items-start">
+            <p class="font-extrabold uppercase text-sm lg:text-3xl leading-none bg-clip-text text-transparent" style="background-image: linear-gradient(127deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);">50+</p>
+            <p class="text-2xs lg:text-sm font-medium text-black-light1 leading-none mt-0.5">Program</p>
+          </div>
+        </div> -->
+      </div>
+
+      <!-- Col 3: stat (24/7) top, photo (guitar) bottom -->
+      <div class="flex flex-col gap-1.5 lg:gap-3 p-1.5 lg:p-3 rounded-3xl border-2 border-dashed border-blue-light4 flex-1 lg:flex-none lg:w-53">
+        <!-- <div class="flex items-center justify-center gap-1 lg:gap-2 rounded-xl h-14 lg:h-24 px-2 lg:px-3 shrink-0" style="background: linear-gradient(to bottom, rgba(255,255,255,0.85), rgba(255,255,255,0.9));">
+          <img src={`${BASE_URL}/images/hero-icon-clock.webp`} alt="" class="size-7 lg:size-12 shrink-0" />
+          <div class="flex flex-col items-start">
+            <p class="font-extrabold uppercase text-sm lg:text-3xl leading-none bg-clip-text text-transparent" style="background-image: linear-gradient(127deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);">24/7</p>
+            <p class="text-2xs lg:text-sm font-medium text-black-light1 leading-none mt-0.5">Dukungan</p>
+          </div>
+        </div> -->
+        <div class="rounded-xl overflow-hidden h-36 lg:h-80">
+          <img src={`${BASE_URL}/images/hero-photo-guitar.webp`} alt="" class="w-full h-full object-cover object-right" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CTA button -->
+  <div class="relative flex flex-col items-center gap-4 pb-2 top-6 lg:top-12">
+    <p class="font-semibold uppercase text-xs text-center whitespace-nowrap" style="color: #fcc43f;">Pelajari Lebih Lanjut</p>
+    <a href={`${BASE_URL}/#tentang-bnn`} class="flex items-center justify-center size-10 rounded-full border-2 animate-bounce" style="border-color: #fcc43f;">
+      <img src={`${BASE_URL}/images/hero-arrow-down.svg`} alt="" class="size-5" />
+    </a>
+  </div>
+
+</section>

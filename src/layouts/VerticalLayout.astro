@@ -1,0 +1,29 @@
+---
+import "@/styles/globals.css"
+
+import { SITE_DESCRIPTION, SITE_TITLE } from "@/consts"
+
+import BaseHead from "@/components/BaseHead.astro"
+
+
+interface Props {
+    title?: string
+    description?: string
+}
+
+const { title = SITE_TITLE, description = SITE_DESCRIPTION } = Astro.props
+---
+
+<html lang="id" class="scroll-smooth">
+    <head>
+        <BaseHead title={title} description={description} />
+        <link rel="stylesheet" href="https://cdnstatic.detik.com/minisite/2026/Teman%20Mudik%202026/themes.css"/>
+    </head>
+    <body class:list={["min-h-screen relative bg-white"]}>
+        <!-- Tag for SEO -->
+        <h1 class="head-1 sr-only">Home - Teman Mudik</h1>
+        <main class="relative flex-1 h-svh mx-auto w-full max-w-120 shadow-lg">
+            <slot />
+        </main>
+    </body>
+</html>

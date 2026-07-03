@@ -1,0 +1,31 @@
+---
+
+import MainLayout from "@/layouts/MainLayout.astro"
+
+import Hero from "@/components/Hero.astro"
+import Livestreaming from "@/components/Livestreaming.astro"
+import Misi from "@/components/Misi.astro"
+import Bersinar from "@/components/Bersinar.astro"
+import DesaBersinar from "@/components/DesaBersinar.astro"
+import Contact from "@/components/Contact.astro"
+import Video from "@/components/Video.astro"
+import VideoFlash from "@/components/VideoFlash.astro"
+import ArtikelTerbaru from "@/components/ArtikelTerbaru.astro"
+import Gallery from "@/components/Gallery.astro"
+import AgendaTripleSlider from "@/components/AgendaTripleSlider.astro"
+
+---
+
+<MainLayout>
+  <Hero />
+  <AgendaTripleSlider />
+  <Livestreaming videoSrc="https://20.detik.com/embed/260505062" />
+  <Misi />
+  <!-- <Bersinar /> -->
+  <DesaBersinar />
+  <Contact />
+  <Gallery />
+  <Video />
+  <VideoFlash />
+  <ArtikelTerbaru />
+</MainLayout>

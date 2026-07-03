@@ -1,0 +1,32 @@
+---
+// Variant of the home page with a single sponsor ad (BRI only).
+// Bank Mandiri ad is hidden in both the Header drawer and the Misi section.
+// Use this slice when only one banner image is available.
+
+import MainLayout from "@/layouts/MainLayout.astro"
+
+import Hero from "@/components/Hero.astro"
+import Agenda from "@/components/Agenda.astro"
+import Livestreaming from "@/components/Livestreaming.astro"
+import Misi from "@/components/Misi.astro"
+import DesaBersinar from "@/components/DesaBersinar.astro"
+import Contact from "@/components/Contact.astro"
+import Video from "@/components/Video.astro"
+import VideoFlash from "@/components/VideoFlash.astro"
+import ArtikelTerbaru from "@/components/ArtikelTerbaru.astro"
+import Gallery from "@/components/Gallery.astro"
+---
+
+<MainLayout oneAds={true}>
+  <Hero />
+  <Agenda oneAds={true} />
+  <Livestreaming videoSrc="https://20.detik.com/embed/260505062" />
+  <Misi oneAds={true} />
+  <!-- <Bersinar /> -->
+  <DesaBersinar />
+  <Contact />
+  <Gallery />
+  <Video videoSrc="https://www.youtube.com/embed/J7Lb_jgSgTY" />
+  <VideoFlash />
+  <ArtikelTerbaru />
+</MainLayout>

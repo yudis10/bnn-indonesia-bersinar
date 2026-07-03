@@ -1,0 +1,102 @@
+---
+import { BASE_URL } from "@/consts"
+
+interface Props {
+  /** When true, hides the Bank Mandiri sponsor ad (shows BRI only). */
+  oneAds?: boolean
+}
+const { oneAds = false } = Astro.props
+
+const cards = [
+  {
+    title: "Melindungi",
+    desc: "Kami berkomitmen untuk melindungi masyarakat dari bahaya penyalahgunaan narkoba melalui edukasi dan pencegahan yang efektif",
+    icon: `${BASE_URL}/images/misi-icon-melindungi.webp`,
+  },
+  {
+    title: "Memulihkan",
+    desc: "Memberikan dukungan dan program rehabilitasi yang komprehensif untuk membantu pemulihan mereka yang terdampak narkoba",
+    icon: `${BASE_URL}/images/misi-icon-memulihkan.webp`,
+  },
+  {
+    title: "Memberdayakan",
+    desc: "Memberdayakan generasi muda dengan keterampilan dan peluang untuk membangun masa depan yang lebih cerah tanpa narkoba",
+    icon: `${BASE_URL}/images/misi-icon-memberdayakan.webp`,
+  },
+]
+---
+
+<section id="tentang-bnn" class="relative flex flex-col items-center overflow-hidden bg-white py-10 lg:py-16">
+
+  <div class="relative flex flex-col items-center gap-8 w-full px-4 lg:px-0 lg:max-w-5xl">
+
+    <!-- BNN logo -->
+    <img src={`${BASE_URL}/images/logo-bnn.webp`} alt="BNN" class="size-16 lg:size-24" />
+
+    <!-- Heading + description -->
+    <div class="flex flex-col items-center gap-5 lg:max-w-2xl text-center">
+      <div class="flex flex-col items-center gap-2.5">
+        <p class="font-extrabold uppercase text-2xl text-pretty lg:text-3xl text-black-light1 leading-snug">
+          <!-- Misi Kami untuk<br />Indonesia yang lebih baik -->
+           WAR ON DRUGS FOR HUMANITY
+        </p>
+        <div class="h-1.5 w-12 rounded-full" style="background-color: #fcd373;"></div>
+      </div>
+      <p class="whitespace-pre-line text-sm lg:text-base text-black-light1 leading-relaxed text-center">Badan Narkotika Nasional (disingkat BNN) adalah sebuah Lembaga Pemerintah Non Kementerian (LPNK) Indonesia yang mempunyai tugas melaksanakan tugas negara di bidang pencegahan, penyalahgunaan dan peredaran obat-obatan terlarang. BNN bukan hanya tentang penegakan hukum. Kami adalah mitra Anda dalam menciptakan lingkungan yang aman, sehat, dan penuh harapan.</p>
+    </div>
+
+    <!-- Mission cards -->
+    <div class="flex flex-col lg:flex-row items-center justify-center gap-3 lg:gap-8 w-full">
+      {cards.map(card => (
+        <div class="border-2 border-dashed rounded-3xl p-3 shrink-0" style="border-color: #e0e5e8;">
+          <div
+            class="flex flex-col items-center gap-2 p-5 rounded-xl w-72"
+            style="background: linear-gradient(to bottom, #fbfbfb, #fafafa);"
+          >
+            <!-- Icon -->
+            <div class="size-16 shrink-0">
+              <img src={card.icon} alt="" class="w-full h-full object-contain" />
+            </div>
+            <!-- Title + divider + desc -->
+            <p
+              class="font-bold text-lg text-center bg-clip-text text-transparent"
+              style="background-image: linear-gradient(165deg, rgb(1, 205, 219) 3.33%, rgb(141, 75, 230) 108.79%);"
+            >
+              {card.title}
+            </p>
+            <p class="whitespace-pre-line text-xs text-black-light1 text-center leading-relaxed">{card.desc}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Sponsor logos -->
+    <div class="flex flex-col items-center gap-4">
+      <p class="text-xs text-black-light1 text-center">didukung oleh :</p>
+      <div class="flex items-end gap-8">
+        <div class="ads-sponsor">
+          <ins>
+            <img src={`https://cdnstatic.detik.com/minisite/bnn-bersinar/logo-bri.webp`} alt="Bank BRI" height="20" style="height: 20px;" />
+          </ins>
+        </div>
+        {!oneAds && (
+          <div class="ads-sponsor">
+            <ins>
+              <a class="pointer-events-none lg:pointer-events-auto" href="https://www.bankmandiri.co.id/" target="_blank">
+                <img src={`https://cdnstatic.detik.com/minisite/bnn-bersinar/logo-mandiri.webp`} alt="Bank Mandiri" height="32" style="height: 32px;" />
+              </a>              
+            </ins>
+          </div>
+        )}
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style is:global>
+  .ads-sponsor {   
+    max-width: 125px;
+    max-height: 36px;
+  }
+</style>

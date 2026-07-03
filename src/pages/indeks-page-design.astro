@@ -1,0 +1,10 @@
+---
+import MainLayout from "@/layouts/MainLayout.astro"
+import IndeksPageDesignList from "@/components/IndeksPageDesign"
+---
+
+<MainLayout>
+    <div class="px-4 lg:mt-44 mt-10">
+        <IndeksPageDesignList client:only="react" />
+    </div>
+</MainLayout>

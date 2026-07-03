@@ -1,0 +1,65 @@
+---
+import "@/styles/globals.css"
+
+import { SITE_DESCRIPTION, SITE_TITLE } from "@/consts"
+
+import BaseHead from "@/components/BaseHead.astro"
+import BackToTop from "@/components/BackToTop.astro"
+import Footer from "@/components/Footer.astro"
+import Header from "@/components/Header.astro"
+
+interface Props {
+    title?: string
+    description?: string
+    /** When true, hides the Bank Mandiri sponsor ad site-wide (Header drawer + Misi). */
+    oneAds?: boolean
+}
+
+const { title = SITE_TITLE, description = SITE_DESCRIPTION, oneAds = false } = Astro.props
+---
+
+<html lang="id" class="scroll-smooth">
+    <head>
+        <BaseHead title={title} description={description} />
+        <script is:inline>
+            // Keep the URL-hash target anchored while the page loads.
+            // Late content (map satker table, swiper re-layout) shifts the
+            // section after the browser's native fragment jump; this re-anchors
+            // until layout settles, and backs off as soon as the user scrolls.
+            ;(function () {
+                var id = location.hash.slice(1)
+                if (!id) return
+                var moved = false
+                function stop() { moved = true }
+                ;['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (ev) {
+                    addEventListener(ev, stop, { once: true, passive: true })
+                })
+                var start = Date.now()
+                var stable = 0
+                var timer = setInterval(function () {
+                    var target = document.getElementById(id)
+                    if (moved || !target || Date.now() - start > 8000) {
+                        clearInterval(timer)
+                        return
+                    }
+                    var pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0
+                    var off = target.getBoundingClientRect().top - pad
+                    if (Math.abs(off) > 2 && scrollY + innerHeight < document.documentElement.scrollHeight - 2) {
+                        stable = 0
+                        target.scrollIntoView({ behavior: 'instant' })
+                    } else if (document.readyState === 'complete' && ++stable >= 10) {
+                        clearInterval(timer)
+                    }
+                }, 150)
+            })()
+        </script>
+    </head>
+    <body class="flex min-h-screen flex-col bg-white">
+        <Header oneAds={oneAds} />
+        <main class="isolate mx-auto w-full flex-1">
+            <slot />
+        </main>
+        <Footer />
+        <BackToTop />
+    </body>
+</html>
